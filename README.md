@@ -14,9 +14,9 @@ I contribute fixes, features, and regression tests to public projects in develop
 
 <!-- OSS-STATS:START -->
 
-#### Contribution snapshot — 26 December 2026
+#### Contribution snapshot — 27 December 2026
 
-Public pull requests authored by [@Devesh-Yadav10](https://github.com/Devesh-Yadav10), targeting repositories owned by other accounts. The rolling 12-month window starts on 2025-12-26. Merges are counted by merge date; other period metrics use PR creation date.
+Public pull requests authored by [@Devesh-Yadav10](https://github.com/Devesh-Yadav10), targeting repositories owned by other accounts. The rolling 12-month window starts on 2025-12-27. Merges are counted by merge date; other period metrics use PR creation date.
 
 | Metric | Last 12 months | All time |
 | :--- | ---: | ---: |
@@ -27,7 +27,7 @@ Public pull requests authored by [@Devesh-Yadav10](https://github.com/Devesh-Yad
 | Distinct external repositories with PRs | 18 | 21 |
 | Distinct external repositories with merged PRs | 11 | 12 |
 
-**Live GitHub evidence:** [Merged PRs in the snapshot period](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Amerged+merged%3A%3E%3D2025-12-26&type=pullrequests) · [All merged external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Amerged&type=pullrequests) · [Open external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Aopen&type=pullrequests) · [All external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10&type=pullrequests) · [Contribution activity](https://github.com/Devesh-Yadav10?tab=overview)
+**Live GitHub evidence:** [Merged PRs in the snapshot period](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Amerged+merged%3A%3E%3D2025-12-27&type=pullrequests) · [All merged external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Amerged&type=pullrequests) · [Open external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Aopen&type=pullrequests) · [All external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10&type=pullrequests) · [Contribution activity](https://github.com/Devesh-Yadav10?tab=overview)
 
 Automatically refreshed by GitHub Actions every six hours. Open PRs and PRs targeting my own repositories do not count toward external merges. Counts reflect public GitHub records, not submissions or approvals.
 
@@ -50,7 +50,7 @@ Broader GitHub activity: **62** public authored PRs (including personal reposito
 | [Myparadox-creator/REGRAVA](https://github.com/Myparadox-creator/REGRAVA) | 1 | [#48](https://github.com/Myparadox-creator/REGRAVA/pull/48) fix(frontend): reset repository state and expose mobile Issue Sentinel |
 | [naborajs/birthday-bloom](https://github.com/naborajs/birthday-bloom) | 1 | [#145](https://github.com/naborajs/birthday-bloom/pull/145) fix(ui): improve share modal responsiveness and accessibility |
 
-Earlier merged external PRs: **1** — [view history](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Amerged+merged%3A%3C2025-12-26&type=pullrequests).
+Earlier merged external PRs: **1** — [view history](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Amerged+merged%3A%3C2025-12-27&type=pullrequests).
 
 </details>
 
