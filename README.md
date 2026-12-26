@@ -20,9 +20,9 @@ Public pull requests authored by [@Devesh-Yadav10](https://github.com/Devesh-Yad
 
 | Metric | Last 12 months | All time |
 | :--- | ---: | ---: |
-| **Merged external pull requests** | **21** | **22** |
+| **Merged external pull requests** | **26** | **27** |
 | External pull requests opened | 49 | 53 |
-| External pull requests currently open | 26 | 27 |
+| External pull requests currently open | 21 | 22 |
 | Closed without merging | 2 | 4 |
 | Distinct external repositories with PRs | 18 | 21 |
 | Distinct external repositories with merged PRs | 11 | 12 |
@@ -38,7 +38,7 @@ Broader GitHub activity: **62** public authored PRs (including personal reposito
 
 | Upstream repository | Merged PRs | Contributions |
 | :--- | ---: | :--- |
-| [clean09/loopscope](https://github.com/clean09/loopscope) | 5 | [#32](https://github.com/clean09/loopscope/pull/32) feat: add keyboard shortcuts for effect selection · [#31](https://github.com/clean09/loopscope/pull/31) fix(ui): keep the deck on screen and docked on phones · [#29](https://github.com/clean09/loopscope/pull/29) fix(a11y): announce active effects and playback state to screen readers · [#27](https://github.com/clean09/loopscope/pull/27) fix: recover playback from unplayable music files · [#26](https://github.com/clean09/loopscope/pull/26) fix: prevent global keyboard shortcuts from overriding native controls |
+| [clean09/loopscope](https://github.com/clean09/loopscope) | 10 | [#37](https://github.com/clean09/loopscope/pull/37) feat: add audio-reactive Starfield effect · [#36](https://github.com/clean09/loopscope/pull/36) feat: add Spectrum Mountains effect · [#35](https://github.com/clean09/loopscope/pull/35) feat: add LED Grid spectrum effect · [#34](https://github.com/clean09/loopscope/pull/34) feat: add Lissajous scope effect · [#33](https://github.com/clean09/loopscope/pull/33) feat: add Beat Bounce visualizer effect · [#32](https://github.com/clean09/loopscope/pull/32) feat: add keyboard shortcuts for effect selection · [#31](https://github.com/clean09/loopscope/pull/31) fix(ui): keep the deck on screen and docked on phones · [#29](https://github.com/clean09/loopscope/pull/29) fix(a11y): announce active effects and playback state to screen readers · [#27](https://github.com/clean09/loopscope/pull/27) fix: recover playback from unplayable music files · [#26](https://github.com/clean09/loopscope/pull/26) fix: prevent global keyboard shortcuts from overriding native controls |
 | [saksham10arora-dotcom/ecx](https://github.com/saksham10arora-dotcom/ecx) | 5 | [#268](https://github.com/saksham10arora-dotcom/ecx/pull/268) fix(agent-sync): derive reply destination from message sender · [#266](https://github.com/saksham10arora-dotcom/ecx/pull/266) fix(hooks): recognize image messages in completion timing · [#265](https://github.com/saksham10arora-dotcom/ecx/pull/265) fix(hooks): avoid blocking completion when no tests are collected · [#264](https://github.com/saksham10arora-dotcom/ecx/pull/264) fix(agent-sync): preserve first message when mail file is created · [#263](https://github.com/saksham10arora-dotcom/ecx/pull/263) fix(memory): read correct PostCompact summary field |
 | [draarivpatel-ui/sentinel-lint](https://github.com/draarivpatel-ui/sentinel-lint) | 2 | [#214](https://github.com/draarivpatel-ui/sentinel-lint/pull/214) fix(terraform): detect open security group ingress in literal lists · [#212](https://github.com/draarivpatel-ui/sentinel-lint/pull/212) feat(terraform): detect unencrypted DocumentDB clusters |
 | [PicadoLabs/build-with-ai](https://github.com/PicadoLabs/build-with-ai) | 2 | [#331](https://github.com/PicadoLabs/build-with-ai/pull/331) fix(templates): reject unknown project keys during lint · [#321](https://github.com/PicadoLabs/build-with-ai/pull/321) fix(tests): discover test files automatically |
