@@ -134,7 +134,8 @@ def render(today, all_prs, merged_prs, recent_merged_prs, own_repos):
         "",
         f"Broader GitHub activity: **{len(all_prs)}** public authored PRs (including personal repositories) and **{own_repos}** public non-fork repositories. These are separate from the external contribution totals.",
         "",
-        "#### Merged work in the last 12 months",
+        "<details>",
+        "<summary>Explore merged PRs by upstream project</summary>",
         "",
         "| Upstream repository | Merged PRs | Contributions |",
         "| :--- | ---: | :--- |",
@@ -153,6 +154,7 @@ def render(today, all_prs, merged_prs, recent_merged_prs, own_repos):
     older = len(merged_external) - len(recent_merged)
     if older:
         lines += ["", f"Earlier merged external PRs: **{older}** — [view history]({link(base+' is:merged merged:<'+since)})."]
+    lines += ["", "</details>"]
     return "\n".join(lines)
 
 
