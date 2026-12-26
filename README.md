@@ -1,31 +1,16 @@
-<div align="center">
+# Hi, I'm Devesh Yadav
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=6366F1&center=true&vCenter=true&width=700&lines=Hi+there%2C+I%27m+Devesh+%F0%9F%91%8B;AI%2FML+Engineer+%7C+Full-Stack+Dev;Building+AI+Agents+%26+RAG+Systems" alt="Typing SVG" />
+**Backend & AI engineering · Open-source contributor**
 
-</div>
+I build systems that connect reliable backend infrastructure with practical AI applications. My interests include distributed job processing, workflow engines, agent orchestration, retrieval-augmented generation, and software reliability.
 
-<p align="center">
-  I build AI-powered agents, RAG pipelines, intelligent applications, and full-stack systems —
-  from LLM-based assistants to on-device AI and navigation systems.
-</p>
+[LinkedIn](https://www.linkedin.com/in/devesh-yadav-a51b82290/) · [Email](mailto:devesh.extras10@gmail.com) · [Repositories](https://github.com/Devesh-Yadav10?tab=repositories) · [Contribution history](https://github.com/Devesh-Yadav10?tab=overview)
 
-<p align="center">
-  <a href="https://github.com/Devesh-Yadav10">
-    <img src="https://img.shields.io/github/followers/Devesh-Yadav10?label=Follow&style=social" alt="GitHub followers">
-  </a>
-  <a href="https://www.linkedin.com/in/devesh-yadav-a51b82290/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:devesh.extras10@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email">
-  </a>
-</p>
+## Open source
 
----
+I contribute fixes, features, and regression tests to public projects in developer tooling, AI infrastructure, application security, accessibility, and frontend/backend reliability. I focus on clear reproduction steps, focused changes, and verification that maintainers can review. Where applicable, PR descriptions document AI assistance and verification limitations.
 
-### 🌍 Open Source Contributions
-
-I contribute to public projects across AI tooling, developer infrastructure, application security, accessibility, backend reliability, and frontend engineering. My contributions include bug fixes, regression tests, feature development, and improvements to real-world user workflows.
+[![OSS statistics refresh](https://github.com/Devesh-Yadav10/Devesh-Yadav10/actions/workflows/update-oss-stats.yml/badge.svg)](https://github.com/Devesh-Yadav10/Devesh-Yadav10/actions/workflows/update-oss-stats.yml)
 
 <!-- OSS-STATS:START -->
 
@@ -48,7 +33,8 @@ Automatically refreshed by GitHub Actions every six hours. Open PRs and PRs targ
 
 Broader GitHub activity: **61** public authored PRs (including personal repositories) and **28** public non-fork repositories. These are separate from the external contribution totals.
 
-#### Merged work in the last 12 months
+<details>
+<summary>Explore merged PRs by upstream project</summary>
 
 | Upstream repository | Merged PRs | Contributions |
 | :--- | ---: | :--- |
@@ -66,105 +52,38 @@ Broader GitHub activity: **61** public authored PRs (including personal reposito
 
 Earlier merged external PRs: **1** — [view history](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Amerged+merged%3A%3C2025-12-26&type=pullrequests).
 
+</details>
+
 <!-- OSS-STATS:END -->
 
-I aim to make focused, reviewable changes, include appropriate verification or regression coverage, and respond to maintainer feedback. Where applicable, PR descriptions document AI assistance and verification limitations.
+## Selected engineering projects
 
----
+| Project | Engineering focus |
+| :--- | :--- |
+| **[QueueForge](https://github.com/Devesh-Yadav10/QueueForge)** — distributed job processing | Java 21, Spring Boot, PostgreSQL, Redis Streams, React. Worker leases, crash recovery, idempotent submission, retries, dead-letter jobs, and recurring schedules. [CI](https://github.com/Devesh-Yadav10/QueueForge/actions/workflows/ci.yml) |
+| **[FormForge](https://github.com/Devesh-Yadav10/FormForge)** — dynamic form and workflow engine | TypeScript, Express, PostgreSQL, React. Graph-based branching, cycle detection, a custom rule interpreter, immutable versions, optimistic locking, and idempotent submissions. [Hosted app](https://formforge-indol.vercel.app/) · [Interactive demo](https://devesh-yadav10.github.io/FormForge/) |
+| **[DataForge](https://github.com/Devesh-Yadav10/dataforge)** — real-time voice AI assistant | TypeScript, LiveKit, Deepgram, Gemini, Groq, Rime. Interruption-safe conversational turns, generation fencing and tests for stale asynchronous results. |
+| **[Deskline AI](https://github.com/Devesh-Yadav10/Deskline-AI)** — HR/IT helpdesk agent demo | FastAPI, LangGraph, ChromaDB, MCP, PostgreSQL. Bounded agent routing, grounded policy retrieval, explicit confirmation for mock tickets, and restricted database access. Uses synthetic data. |
+| **[NAVIGATE 2.0](https://github.com/Devesh-Yadav10/Dead-Reckoning)** — AI-assisted dead reckoning | Python, PyTorch, inertial sensors and a 15-state error-state EKF. Explores vehicle localization during GNSS outages using neural inference and road geometry. [Collaboration repository](https://github.com/MukulN7/NAVIGATE_2.0) |
+| **[ProdPilot](https://github.com/Devesh-Yadav10/ProdPilot)** — PR risk analysis demo | Python AST analysis for N+1 query patterns, deterministic impact estimates using synthetic metrics, optional LLM summaries, and GitHub webhook integration. |
 
-### 🚀 About Me
+More projects: [Booking Agent](https://github.com/Devesh-Yadav10/Booking-specialist-triage-agent) · [Atlas Scholarship Intelligence](https://github.com/Devesh-Yadav10/Scholarship-Intelligence-Crawler) · [ShopSphere](https://github.com/Devesh-Yadav10/e-commerce-website)
 
-- 🔭 I build **AI agents, RAG systems, and LLM-powered applications**.
-- 🧠 Interested in **multi-agent orchestration, LLM tooling, intelligent automation, and on-device AI**.
-- 🤖 Experienced with **LangChain, LangGraph, LlamaIndex, Hugging Face, PyTorch, and ONNX**.
-- 📱 Exploring **Android development with Kotlin** and deploying ML models on mobile devices.
-- 🧭 Built AI-assisted navigation systems using **IMU/GNSS sensor fusion and ES-EKF**.
-- 💻 I work primarily with **Python, JavaScript/React, and Kotlin**.
-- 📫 Reach me at **devesh.extras10@gmail.com**.
+## Technical toolkit
 
----
+| Area | Tools and concepts |
+| :--- | :--- |
+| Languages | Python · Java · TypeScript · JavaScript · SQL · Kotlin |
+| Backend | Spring Boot · FastAPI · Node.js · Express · REST APIs · background jobs · concurrency · idempotency |
+| AI / ML | LangGraph · LangChain · LlamaIndex · Hugging Face · PyTorch · ONNX · MCP · RAG · vector search |
+| Data & infrastructure | PostgreSQL · Redis · MongoDB · MySQL · SQLite · Docker · GitHub Actions |
+| Frontend & mobile | React · Vite · Tailwind CSS · Gradio · Android · browser speech APIs |
+| Engineering practices | Regression testing · debugging · code review · validation · observability · failure recovery |
 
-### 🛠️ Tech Stack
+## Currently exploring
 
-#### 💻 Languages
+- Reliable backend systems: queues, transaction boundaries, caching, authentication, and production engineering.
+- Agent systems: tool boundaries, persistent state, retrieval quality, and low-latency voice workflows.
+- Open-source collaboration: reproducible bug fixes, testing edge cases, and incorporating maintainer feedback.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-#### 🤖 AI / ML & GenAI
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
-![LlamaIndex](https://img.shields.io/badge/LlamaIndex-6C47FF?style=for-the-badge)
-![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![ONNX](https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white)
-![Gradio](https://img.shields.io/badge/Gradio-FF7C00?style=for-the-badge&logo=gradio&logoColor=white)
-
-#### 🧠 LLM & AI Platforms
-
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white)
-
-#### 🌐 Frontend & Backend
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-#### 📱 Android Development
-
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white)
-
-#### 🗄️ Databases & Cloud
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
-#### 🧰 Developer Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-#### 📐 Mathematics & Engineering
-
-`Linear Algebra` · `Kinematics` · `Numerical Integration` · `Coordinate Transformations` · `Quaternion Algebra` · `Sensor Fusion` · `State Estimation` · `ES-EKF` · `Inertial Navigation`
-
----
-
-### 🌟 Featured Projects
-
-- 🧭 **NAVIGATE 2.0 — AI-Assisted Vehicle Navigation**  
-  AI-augmented smartphone dead reckoning system combining **IMU sensing, CNN+GRU models, ES-EKF sensor fusion**, and road constraints for navigation during GNSS outages.  
-  Repo: https://github.com/MukulN7/NAVIGATE_2.0
-
-- 🤖 **Multi-Agent Booking Assistant**  
-  AI booking assistant built with **LangGraph** and **Gradio**, orchestrating multiple agents for conversational trip planning and execution.  
-  Repo: https://github.com/Devesh-Yadav10/Booking-specialist-triage-agent
-
-- 🛒 **ShopSphere — Full-Stack E-Commerce**  
-  Full-stack e-commerce platform built with **React, Node.js, Express, and MongoDB**, featuring authentication, cart, checkout, and admin functionality.  
-  Repo: https://github.com/Devesh-Yadav10/e-commerce-website
-
-- 🧠 **AI & RAG Applications**  
-  Building LLM-powered applications using **RAG, LangChain, LangGraph, LlamaIndex**, open-source models, and agent-based workflows.  
-  (Add repo/link if you have a specific repo)
-
----
-
-<p align="center">
-  <i>💡 Open to collaborating on AI agents, RAG systems, intelligent applications, and full-stack projects.</i>
-</p>
+Open to collaborating on developer tools, backend systems, and applied AI projects.
