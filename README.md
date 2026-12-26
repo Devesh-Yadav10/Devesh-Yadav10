@@ -23,6 +23,51 @@
 
 ---
 
+### 🌍 Open Source Contributions
+
+I contribute to public projects across AI tooling, developer infrastructure, application security, accessibility, backend reliability, and frontend engineering. My contributions include bug fixes, regression tests, feature development, and improvements to real-world user workflows.
+
+#### Contribution snapshot — 26 December 2026
+
+Public pull requests authored by [@Devesh-Yadav10](https://github.com/Devesh-Yadav10), targeting repositories owned by other accounts. The rolling 12-month window starts on 26 December 2025.
+
+| Metric | Last 12 months | All time |
+| :--- | ---: | ---: |
+| **Merged external pull requests** | **21** | **22** |
+| External pull requests opened | 46 | 50 |
+| External pull requests currently open | 23 | 24 |
+| Closed without merging | 2 | 4 |
+| Distinct external repositories with PRs | 18 | 21 |
+| Distinct external repositories with merged PRs | 11 | 12 |
+
+**Live GitHub evidence:** [Merged PRs in the snapshot period](https://github.com/search?q=is%3Apr%20is%3Apublic%20author%3ADevesh-Yadav10%20-user%3ADevesh-Yadav10%20is%3Amerged%20merged%3A%3E%3D2025-12-26&type=pullrequests) · [All merged external PRs](https://github.com/search?q=is%3Apr%20is%3Apublic%20author%3ADevesh-Yadav10%20-user%3ADevesh-Yadav10%20is%3Amerged&type=pullrequests) · [Open external PRs](https://github.com/search?q=is%3Apr%20is%3Apublic%20author%3ADevesh-Yadav10%20-user%3ADevesh-Yadav10%20is%3Aopen&type=pullrequests) · [All external PRs](https://github.com/search?q=is%3Apr%20is%3Apublic%20author%3ADevesh-Yadav10%20-user%3ADevesh-Yadav10&type=pullrequests) · [Contribution activity](https://github.com/Devesh-Yadav10?tab=overview)
+
+Counts are dated snapshots of public GitHub search results, not live counters; open PRs are not counted as merged, and PRs targeting my own repositories are excluded. Merge status is based on upstream GitHub records, not submissions or approvals.
+
+For broader GitHub activity, I have 59 public authored PRs (including personal repositories) and 28 public non-fork repositories in this snapshot. These are separate from the external contribution totals above.
+
+#### Merged work in the last 12 months
+
+| Upstream repository | Merged pull requests | Contribution areas |
+| :--- | :--- | :--- |
+| [clean09/loopscope](https://github.com/clean09/loopscope) | [#32](https://github.com/clean09/loopscope/pull/32) · [#31](https://github.com/clean09/loopscope/pull/31) · [#29](https://github.com/clean09/loopscope/pull/29) · [#27](https://github.com/clean09/loopscope/pull/27) · [#26](https://github.com/clean09/loopscope/pull/26) | Accessibility announcements, mobile layout, keyboard navigation, and audio playback recovery. |
+| [saksham10arora-dotcom/ecx](https://github.com/saksham10arora-dotcom/ecx) | [#268](https://github.com/saksham10arora-dotcom/ecx/pull/268) · [#266](https://github.com/saksham10arora-dotcom/ecx/pull/266) · [#265](https://github.com/saksham10arora-dotcom/ecx/pull/265) · [#264](https://github.com/saksham10arora-dotcom/ecx/pull/264) · [#263](https://github.com/saksham10arora-dotcom/ecx/pull/263) | Agent message synchronization, completion hooks, and memory handling. |
+| [draarivpatel-ui/sentinel-lint](https://github.com/draarivpatel-ui/sentinel-lint) | [#214](https://github.com/draarivpatel-ui/sentinel-lint/pull/214) · [#212](https://github.com/draarivpatel-ui/sentinel-lint/pull/212) | Terraform security checks for open ingress and unencrypted DocumentDB clusters. |
+| [PicadoLabs/build-with-ai](https://github.com/PicadoLabs/build-with-ai) | [#331](https://github.com/PicadoLabs/build-with-ai/pull/331) · [#321](https://github.com/PicadoLabs/build-with-ai/pull/321) | Automatic test discovery and template validation. |
+| [AryanPatelx/free-model-aggregator](https://github.com/AryanPatelx/free-model-aggregator) | [#111](https://github.com/AryanPatelx/free-model-aggregator/pull/111) | Validation of malformed OpenRouter model identifiers. |
+| [gudakesh07/AfterFrame](https://github.com/gudakesh07/AfterFrame) | [#38](https://github.com/gudakesh07/AfterFrame/pull/38) | Regression coverage for versioned export filenames. |
+| [kunalraha-ai/GrowthSent](https://github.com/kunalraha-ai/GrowthSent) | [#39](https://github.com/kunalraha-ai/GrowthSent/pull/39) | HTML-preview fallback for blank plain-text email alternatives. |
+| [mertkayacs/postkitty](https://github.com/mertkayacs/postkitty) | [#68](https://github.com/mertkayacs/postkitty/pull/68) | Validation of unknown platform names in slash commands. |
+| [mertkayacs/tholos](https://github.com/mertkayacs/tholos) | [#104](https://github.com/mertkayacs/tholos/pull/104) | Model API response validation and regression cases. |
+| [Myparadox-creator/REGRAVA](https://github.com/Myparadox-creator/REGRAVA) | [#48](https://github.com/Myparadox-creator/REGRAVA/pull/48) | Repository-switch state cleanup and mobile Issue Sentinel navigation. |
+| [naborajs/birthday-bloom](https://github.com/naborajs/birthday-bloom) | [#145](https://github.com/naborajs/birthday-bloom/pull/145) | Responsive and accessible sharing modal. |
+
+Earlier merged contribution: [OpenSSF CVE Binary Tool #4945](https://github.com/ossf/cve-bin-tool/pull/4945) — documentation correction (March 2025, excluded from the rolling 12-month count).
+
+I aim to make focused, reviewable changes, include appropriate verification or regression coverage, and respond to maintainer feedback. Where applicable, PR descriptions document AI assistance and verification limitations.
+
+---
+
 ### 🚀 About Me
 
 - 🔭 I build **AI agents, RAG systems, and LLM-powered applications**.
