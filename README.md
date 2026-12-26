@@ -31,40 +31,40 @@ I contribute to public projects across AI tooling, developer infrastructure, app
 
 #### Contribution snapshot — 26 December 2026
 
-Public pull requests authored by [@Devesh-Yadav10](https://github.com/Devesh-Yadav10), targeting repositories owned by other accounts. The rolling 12-month window starts on 26 December 2025.
+Public pull requests authored by [@Devesh-Yadav10](https://github.com/Devesh-Yadav10), targeting repositories owned by other accounts. The rolling 12-month window starts on 2025-12-26. Merges are counted by merge date; other period metrics use PR creation date.
 
 | Metric | Last 12 months | All time |
 | :--- | ---: | ---: |
 | **Merged external pull requests** | **21** | **22** |
-| External pull requests opened | 46 | 50 |
-| External pull requests currently open | 23 | 24 |
+| External pull requests opened | 48 | 52 |
+| External pull requests currently open | 25 | 26 |
 | Closed without merging | 2 | 4 |
 | Distinct external repositories with PRs | 18 | 21 |
 | Distinct external repositories with merged PRs | 11 | 12 |
 
-**Live GitHub evidence:** [Merged PRs in the snapshot period](https://github.com/search?q=is%3Apr%20is%3Apublic%20author%3ADevesh-Yadav10%20-user%3ADevesh-Yadav10%20is%3Amerged%20merged%3A%3E%3D2025-12-26&type=pullrequests) · [All merged external PRs](https://github.com/search?q=is%3Apr%20is%3Apublic%20author%3ADevesh-Yadav10%20-user%3ADevesh-Yadav10%20is%3Amerged&type=pullrequests) · [Open external PRs](https://github.com/search?q=is%3Apr%20is%3Apublic%20author%3ADevesh-Yadav10%20-user%3ADevesh-Yadav10%20is%3Aopen&type=pullrequests) · [All external PRs](https://github.com/search?q=is%3Apr%20is%3Apublic%20author%3ADevesh-Yadav10%20-user%3ADevesh-Yadav10&type=pullrequests) · [Contribution activity](https://github.com/Devesh-Yadav10?tab=overview)
+**Live GitHub evidence:** [Merged PRs in the snapshot period](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Amerged+merged%3A%3E%3D2025-12-26&type=pullrequests) · [All merged external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Amerged&type=pullrequests) · [Open external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Aopen&type=pullrequests) · [All external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10&type=pullrequests) · [Contribution activity](https://github.com/Devesh-Yadav10?tab=overview)
 
-Counts are dated snapshots of public GitHub search results, not live counters; open PRs are not counted as merged, and PRs targeting my own repositories are excluded. Merge status is based on upstream GitHub records, not submissions or approvals.
+Automatically refreshed by GitHub Actions every six hours. Open PRs and PRs targeting my own repositories do not count toward external merges. Counts reflect public GitHub records, not submissions or approvals.
 
-For broader GitHub activity, I have 59 public authored PRs (including personal repositories) and 28 public non-fork repositories in this snapshot. These are separate from the external contribution totals above.
+Broader GitHub activity: **61** public authored PRs (including personal repositories) and **28** public non-fork repositories. These are separate from the external contribution totals.
 
 #### Merged work in the last 12 months
 
-| Upstream repository | Merged pull requests | Contribution areas |
-| :--- | :--- | :--- |
-| [clean09/loopscope](https://github.com/clean09/loopscope) | [#32](https://github.com/clean09/loopscope/pull/32) · [#31](https://github.com/clean09/loopscope/pull/31) · [#29](https://github.com/clean09/loopscope/pull/29) · [#27](https://github.com/clean09/loopscope/pull/27) · [#26](https://github.com/clean09/loopscope/pull/26) | Accessibility announcements, mobile layout, keyboard navigation, and audio playback recovery. |
-| [saksham10arora-dotcom/ecx](https://github.com/saksham10arora-dotcom/ecx) | [#268](https://github.com/saksham10arora-dotcom/ecx/pull/268) · [#266](https://github.com/saksham10arora-dotcom/ecx/pull/266) · [#265](https://github.com/saksham10arora-dotcom/ecx/pull/265) · [#264](https://github.com/saksham10arora-dotcom/ecx/pull/264) · [#263](https://github.com/saksham10arora-dotcom/ecx/pull/263) | Agent message synchronization, completion hooks, and memory handling. |
-| [draarivpatel-ui/sentinel-lint](https://github.com/draarivpatel-ui/sentinel-lint) | [#214](https://github.com/draarivpatel-ui/sentinel-lint/pull/214) · [#212](https://github.com/draarivpatel-ui/sentinel-lint/pull/212) | Terraform security checks for open ingress and unencrypted DocumentDB clusters. |
-| [PicadoLabs/build-with-ai](https://github.com/PicadoLabs/build-with-ai) | [#331](https://github.com/PicadoLabs/build-with-ai/pull/331) · [#321](https://github.com/PicadoLabs/build-with-ai/pull/321) | Automatic test discovery and template validation. |
-| [AryanPatelx/free-model-aggregator](https://github.com/AryanPatelx/free-model-aggregator) | [#111](https://github.com/AryanPatelx/free-model-aggregator/pull/111) | Validation of malformed OpenRouter model identifiers. |
-| [gudakesh07/AfterFrame](https://github.com/gudakesh07/AfterFrame) | [#38](https://github.com/gudakesh07/AfterFrame/pull/38) | Regression coverage for versioned export filenames. |
-| [kunalraha-ai/GrowthSent](https://github.com/kunalraha-ai/GrowthSent) | [#39](https://github.com/kunalraha-ai/GrowthSent/pull/39) | HTML-preview fallback for blank plain-text email alternatives. |
-| [mertkayacs/postkitty](https://github.com/mertkayacs/postkitty) | [#68](https://github.com/mertkayacs/postkitty/pull/68) | Validation of unknown platform names in slash commands. |
-| [mertkayacs/tholos](https://github.com/mertkayacs/tholos) | [#104](https://github.com/mertkayacs/tholos/pull/104) | Model API response validation and regression cases. |
-| [Myparadox-creator/REGRAVA](https://github.com/Myparadox-creator/REGRAVA) | [#48](https://github.com/Myparadox-creator/REGRAVA/pull/48) | Repository-switch state cleanup and mobile Issue Sentinel navigation. |
-| [naborajs/birthday-bloom](https://github.com/naborajs/birthday-bloom) | [#145](https://github.com/naborajs/birthday-bloom/pull/145) | Responsive and accessible sharing modal. |
+| Upstream repository | Merged PRs | Contributions |
+| :--- | ---: | :--- |
+| [clean09/loopscope](https://github.com/clean09/loopscope) | 5 | [#32](https://github.com/clean09/loopscope/pull/32) feat: add keyboard shortcuts for effect selection · [#31](https://github.com/clean09/loopscope/pull/31) fix(ui): keep the deck on screen and docked on phones · [#29](https://github.com/clean09/loopscope/pull/29) fix(a11y): announce active effects and playback state to screen readers · [#27](https://github.com/clean09/loopscope/pull/27) fix: recover playback from unplayable music files · [#26](https://github.com/clean09/loopscope/pull/26) fix: prevent global keyboard shortcuts from overriding native controls |
+| [saksham10arora-dotcom/ecx](https://github.com/saksham10arora-dotcom/ecx) | 5 | [#268](https://github.com/saksham10arora-dotcom/ecx/pull/268) fix(agent-sync): derive reply destination from message sender · [#266](https://github.com/saksham10arora-dotcom/ecx/pull/266) fix(hooks): recognize image messages in completion timing · [#265](https://github.com/saksham10arora-dotcom/ecx/pull/265) fix(hooks): avoid blocking completion when no tests are collected · [#264](https://github.com/saksham10arora-dotcom/ecx/pull/264) fix(agent-sync): preserve first message when mail file is created · [#263](https://github.com/saksham10arora-dotcom/ecx/pull/263) fix(memory): read correct PostCompact summary field |
+| [draarivpatel-ui/sentinel-lint](https://github.com/draarivpatel-ui/sentinel-lint) | 2 | [#214](https://github.com/draarivpatel-ui/sentinel-lint/pull/214) fix(terraform): detect open security group ingress in literal lists · [#212](https://github.com/draarivpatel-ui/sentinel-lint/pull/212) feat(terraform): detect unencrypted DocumentDB clusters |
+| [PicadoLabs/build-with-ai](https://github.com/PicadoLabs/build-with-ai) | 2 | [#331](https://github.com/PicadoLabs/build-with-ai/pull/331) fix(templates): reject unknown project keys during lint · [#321](https://github.com/PicadoLabs/build-with-ai/pull/321) fix(tests): discover test files automatically |
+| [AryanPatelx/free-model-aggregator](https://github.com/AryanPatelx/free-model-aggregator) | 1 | [#111](https://github.com/AryanPatelx/free-model-aggregator/pull/111) fix: reject OpenRouter IDs without model names |
+| [gudakesh07/AfterFrame](https://github.com/gudakesh07/AfterFrame) | 1 | [#38](https://github.com/gudakesh07/AfterFrame/pull/38) test: preserve dots in versioned export filenames |
+| [kunalraha-ai/GrowthSent](https://github.com/kunalraha-ai/GrowthSent) | 1 | [#39](https://github.com/kunalraha-ai/GrowthSent/pull/39) fix(mail): use HTML preview when plain alternative is blank |
+| [mertkayacs/postkitty](https://github.com/mertkayacs/postkitty) | 1 | [#68](https://github.com/mertkayacs/postkitty/pull/68) fix: report unknown platform names in mixed slash commands |
+| [mertkayacs/tholos](https://github.com/mertkayacs/tholos) | 1 | [#104](https://github.com/mertkayacs/tholos/pull/104) fix(settings): validate model test response before reporting success |
+| [Myparadox-creator/REGRAVA](https://github.com/Myparadox-creator/REGRAVA) | 1 | [#48](https://github.com/Myparadox-creator/REGRAVA/pull/48) fix(frontend): reset repository state and expose mobile Issue Sentinel |
+| [naborajs/birthday-bloom](https://github.com/naborajs/birthday-bloom) | 1 | [#145](https://github.com/naborajs/birthday-bloom/pull/145) fix(ui): improve share modal responsiveness and accessibility |
 
-Earlier merged contribution: [OpenSSF CVE Binary Tool #4945](https://github.com/ossf/cve-bin-tool/pull/4945) — documentation correction (March 2025, excluded from the rolling 12-month count).
+Earlier merged external PRs: **1** — [view history](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Amerged+merged%3A%3C2025-12-26&type=pullrequests).
 
 <!-- OSS-STATS:END -->
 
