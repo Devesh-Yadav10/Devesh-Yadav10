@@ -27,6 +27,8 @@
 
 I contribute to public projects across AI tooling, developer infrastructure, application security, accessibility, backend reliability, and frontend engineering. My contributions include bug fixes, regression tests, feature development, and improvements to real-world user workflows.
 
+<!-- OSS-STATS:START -->
+
 #### Contribution snapshot — 26 December 2026
 
 Public pull requests authored by [@Devesh-Yadav10](https://github.com/Devesh-Yadav10), targeting repositories owned by other accounts. The rolling 12-month window starts on 26 December 2025.
@@ -63,6 +65,8 @@ For broader GitHub activity, I have 59 public authored PRs (including personal r
 | [naborajs/birthday-bloom](https://github.com/naborajs/birthday-bloom) | [#145](https://github.com/naborajs/birthday-bloom/pull/145) | Responsive and accessible sharing modal. |
 
 Earlier merged contribution: [OpenSSF CVE Binary Tool #4945](https://github.com/ossf/cve-bin-tool/pull/4945) — documentation correction (March 2025, excluded from the rolling 12-month count).
+
+<!-- OSS-STATS:END -->
 
 I aim to make focused, reviewable changes, include appropriate verification or regression coverage, and respond to maintainer feedback. Where applicable, PR descriptions document AI assistance and verification limitations.
 
