@@ -27,20 +27,20 @@ Each link provides the upstream discussion, implementation and verification reco
 
 <!-- OSS-STATS:START -->
 
-#### Contribution snapshot — 27 December 2026
+#### Contribution snapshot — 28 December 2026
 
-Public pull requests authored by [@Devesh-Yadav10](https://github.com/Devesh-Yadav10), targeting repositories owned by other accounts. The rolling 12-month window starts on 2025-12-27. Merges are counted by merge date; other period metrics use PR creation date.
+Public pull requests authored by [@Devesh-Yadav10](https://github.com/Devesh-Yadav10), targeting repositories owned by other accounts. The rolling 12-month window starts on 2025-12-28. Merges are counted by merge date; other period metrics use PR creation date.
 
 | Metric | Last 12 months | All time |
 | :--- | ---: | ---: |
-| **Merged external pull requests** | **32** | **33** |
+| **Merged external pull requests** | **39** | **40** |
 | External pull requests opened | 82 | 86 |
-| External pull requests currently open | 47 | 48 |
+| External pull requests currently open | 40 | 41 |
 | Closed without merging | 3 | 5 |
 | Distinct external repositories with PRs | 31 | 34 |
-| Distinct external repositories with merged PRs | 13 | 14 |
+| Distinct external repositories with merged PRs | 18 | 19 |
 
-**Live GitHub evidence:** [Merged PRs in the snapshot period](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Amerged+merged%3A%3E%3D2025-12-27&type=pullrequests) · [All merged external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Amerged&type=pullrequests) · [Open external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Aopen&type=pullrequests) · [All external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10&type=pullrequests) · [Contribution activity](https://github.com/Devesh-Yadav10?tab=overview)
+**Live GitHub evidence:** [Merged PRs in the snapshot period](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Amerged+merged%3A%3E%3D2025-12-28&type=pullrequests) · [All merged external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Amerged&type=pullrequests) · [Open external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Aopen&type=pullrequests) · [All external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10&type=pullrequests) · [Contribution activity](https://github.com/Devesh-Yadav10?tab=overview)
 
 Automatically refreshed by GitHub Actions every six hours. Open PRs and PRs targeting my own repositories do not count toward external merges. Counts reflect public GitHub records, not submissions or approvals.
 
@@ -53,19 +53,24 @@ Broader GitHub activity: **98** public authored PRs (including personal reposito
 | :--- | ---: | :--- |
 | [clean09/loopscope](https://github.com/clean09/loopscope) | 13 | [#41](https://github.com/clean09/loopscope/pull/41) Add Kaleidoscope shader effect · [#39](https://github.com/clean09/loopscope/pull/39) Add optional FPS counter with persistent setting · [#38](https://github.com/clean09/loopscope/pull/38) feat: add Word Pulse effect · [#37](https://github.com/clean09/loopscope/pull/37) feat: add audio-reactive Starfield effect · [#36](https://github.com/clean09/loopscope/pull/36) feat: add Spectrum Mountains effect · [#35](https://github.com/clean09/loopscope/pull/35) feat: add LED Grid spectrum effect · [#34](https://github.com/clean09/loopscope/pull/34) feat: add Lissajous scope effect · [#33](https://github.com/clean09/loopscope/pull/33) feat: add Beat Bounce visualizer effect · [#32](https://github.com/clean09/loopscope/pull/32) feat: add keyboard shortcuts for effect selection · [#31](https://github.com/clean09/loopscope/pull/31) fix(ui): keep the deck on screen and docked on phones · [#29](https://github.com/clean09/loopscope/pull/29) fix(a11y): announce active effects and playback state to screen readers · [#27](https://github.com/clean09/loopscope/pull/27) fix: recover playback from unplayable music files · [#26](https://github.com/clean09/loopscope/pull/26) fix: prevent global keyboard shortcuts from overriding native controls |
 | [saksham10arora-dotcom/ecx](https://github.com/saksham10arora-dotcom/ecx) | 5 | [#268](https://github.com/saksham10arora-dotcom/ecx/pull/268) fix(agent-sync): derive reply destination from message sender · [#266](https://github.com/saksham10arora-dotcom/ecx/pull/266) fix(hooks): recognize image messages in completion timing · [#265](https://github.com/saksham10arora-dotcom/ecx/pull/265) fix(hooks): avoid blocking completion when no tests are collected · [#264](https://github.com/saksham10arora-dotcom/ecx/pull/264) fix(agent-sync): preserve first message when mail file is created · [#263](https://github.com/saksham10arora-dotcom/ecx/pull/263) fix(memory): read correct PostCompact summary field |
+| [PicadoLabs/build-with-ai](https://github.com/PicadoLabs/build-with-ai) | 3 | [#332](https://github.com/PicadoLabs/build-with-ai/pull/332) fix(cli): reject unknown commands before opening menu · [#331](https://github.com/PicadoLabs/build-with-ai/pull/331) fix(templates): reject unknown project keys during lint · [#321](https://github.com/PicadoLabs/build-with-ai/pull/321) fix(tests): discover test files automatically |
+| [dhawalshankar/golang4all](https://github.com/dhawalshankar/golang4all) | 2 | [#33](https://github.com/dhawalshankar/golang4all/pull/33) fix: retry failed admin post loading · [#32](https://github.com/dhawalshankar/golang4all/pull/32) fix: restore blog navigation on browser history changes |
 | [draarivpatel-ui/sentinel-lint](https://github.com/draarivpatel-ui/sentinel-lint) | 2 | [#214](https://github.com/draarivpatel-ui/sentinel-lint/pull/214) fix(terraform): detect open security group ingress in literal lists · [#212](https://github.com/draarivpatel-ui/sentinel-lint/pull/212) feat(terraform): detect unencrypted DocumentDB clusters |
-| [PicadoLabs/build-with-ai](https://github.com/PicadoLabs/build-with-ai) | 2 | [#331](https://github.com/PicadoLabs/build-with-ai/pull/331) fix(templates): reject unknown project keys during lint · [#321](https://github.com/PicadoLabs/build-with-ai/pull/321) fix(tests): discover test files automatically |
 | [tonydzi/hot-session-search](https://github.com/tonydzi/hot-session-search) | 2 | [#25](https://github.com/tonydzi/hot-session-search/pull/25) Respect explicit offsets in session timestamps · [#24](https://github.com/tonydzi/hot-session-search/pull/24) Normalize session text and search terms to NFC |
 | [adam-atomic-git/design-system-atomic](https://github.com/adam-atomic-git/design-system-atomic) | 1 | [#42](https://github.com/adam-atomic-git/design-system-atomic/pull/42) fix(audit): ignore quoted CSS text when detecting hardcoded values |
+| [akosbeke/plan-says-run](https://github.com/akosbeke/plan-says-run) | 1 | [#257](https://github.com/akosbeke/plan-says-run/pull/257) fix(app): require enough days for the weekly runs (#253) |
 | [AryanPatelx/free-model-aggregator](https://github.com/AryanPatelx/free-model-aggregator) | 1 | [#111](https://github.com/AryanPatelx/free-model-aggregator/pull/111) fix: reject OpenRouter IDs without model names |
+| [gacherubini/revy-agents](https://github.com/gacherubini/revy-agents) | 1 | [#197](https://github.com/gacherubini/revy-agents/pull/197) feat: Warn when the workspace disk is almost full |
 | [gudakesh07/AfterFrame](https://github.com/gudakesh07/AfterFrame) | 1 | [#38](https://github.com/gudakesh07/AfterFrame/pull/38) test: preserve dots in versioned export filenames |
 | [kunalraha-ai/GrowthSent](https://github.com/kunalraha-ai/GrowthSent) | 1 | [#39](https://github.com/kunalraha-ai/GrowthSent/pull/39) fix(mail): use HTML preview when plain alternative is blank |
 | [mertkayacs/postkitty](https://github.com/mertkayacs/postkitty) | 1 | [#68](https://github.com/mertkayacs/postkitty/pull/68) fix: report unknown platform names in mixed slash commands |
 | [mertkayacs/tholos](https://github.com/mertkayacs/tholos) | 1 | [#104](https://github.com/mertkayacs/tholos/pull/104) fix(settings): validate model test response before reporting success |
+| [mohmad-dev/egypt-id-js](https://github.com/mohmad-dev/egypt-id-js) | 1 | [#89](https://github.com/mohmad-dev/egypt-id-js/pull/89) feat: add isBornInYear helper |
 | [Myparadox-creator/REGRAVA](https://github.com/Myparadox-creator/REGRAVA) | 1 | [#48](https://github.com/Myparadox-creator/REGRAVA/pull/48) fix(frontend): reset repository state and expose mobile Issue Sentinel |
 | [naborajs/birthday-bloom](https://github.com/naborajs/birthday-bloom) | 1 | [#145](https://github.com/naborajs/birthday-bloom/pull/145) fix(ui): improve share modal responsiveness and accessibility |
+| [vaytechlounge/VAY-Engine](https://github.com/vaytechlounge/VAY-Engine) | 1 | [#8](https://github.com/vaytechlounge/VAY-Engine/pull/8) fix(launcher): distinguish an empty workspace from unmatched searches |
 
-Earlier merged external PRs: **1** — [view history](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Amerged+merged%3A%3C2025-12-27&type=pullrequests).
+Earlier merged external PRs: **1** — [view history](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Amerged+merged%3A%3C2025-12-28&type=pullrequests).
 
 </details>
 
