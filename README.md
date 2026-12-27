@@ -34,17 +34,17 @@ Public pull requests authored by [@Devesh-Yadav10](https://github.com/Devesh-Yad
 | Metric | Last 12 months | All time |
 | :--- | ---: | ---: |
 | **Merged external pull requests** | **32** | **33** |
-| External pull requests opened | 78 | 82 |
-| External pull requests currently open | 43 | 44 |
+| External pull requests opened | 79 | 83 |
+| External pull requests currently open | 44 | 45 |
 | Closed without merging | 3 | 5 |
-| Distinct external repositories with PRs | 27 | 30 |
+| Distinct external repositories with PRs | 28 | 31 |
 | Distinct external repositories with merged PRs | 13 | 14 |
 
 **Live GitHub evidence:** [Merged PRs in the snapshot period](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Amerged+merged%3A%3E%3D2025-12-27&type=pullrequests) · [All merged external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Amerged&type=pullrequests) · [Open external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Aopen&type=pullrequests) · [All external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10&type=pullrequests) · [Contribution activity](https://github.com/Devesh-Yadav10?tab=overview)
 
 Automatically refreshed by GitHub Actions every six hours. Open PRs and PRs targeting my own repositories do not count toward external merges. Counts reflect public GitHub records, not submissions or approvals.
 
-Broader GitHub activity: **91** public authored PRs (including personal repositories) and **28** public non-fork repositories. These are separate from the external contribution totals.
+Broader GitHub activity: **92** public authored PRs (including personal repositories) and **28** public non-fork repositories. These are separate from the external contribution totals.
 
 <details>
 <summary>Explore merged PRs by upstream project</summary>
