@@ -12,6 +12,19 @@ I contribute fixes, features, and regression tests to public projects in develop
 
 [![OSS statistics refresh](https://github.com/Devesh-Yadav10/Devesh-Yadav10/actions/workflows/update-oss-stats.yml/badge.svg)](https://github.com/Devesh-Yadav10/Devesh-Yadav10/actions/workflows/update-oss-stats.yml)
 
+### Selected upstream contributions
+
+| Merged pull request | Engineering contribution |
+| :--- | :--- |
+| [ECX #268](https://github.com/saksham10arora-dotcom/ecx/pull/268) | Correct agent-message reply routing and add sender/recipient regression coverage. |
+| [Sentinel-lint #214](https://github.com/draarivpatel-ui/sentinel-lint/pull/214) | Detect insecure Terraform ingress rules in literal lists of objects. |
+| [REGRAVA #48](https://github.com/Myparadox-creator/REGRAVA/pull/48) | Prevent stale asynchronous dashboard state across repository switches and expose mobile Issue Sentinel. |
+| [Build-with-ai #331](https://github.com/PicadoLabs/build-with-ai/pull/331) | Reject invalid project keys during template linting while preserving compatibility. |
+| [LoopScope #32](https://github.com/clean09/loopscope/pull/32) | Add effect-selection keyboard shortcuts with navigation guards and regression tests. |
+| [Birthday-bloom #145](https://github.com/naborajs/birthday-bloom/pull/145) | Improve share-modal accessibility and responsive layout, with regression tests and visual comparisons. |
+
+Each link provides the upstream discussion, implementation and verification record.
+
 <!-- OSS-STATS:START -->
 
 #### Contribution snapshot — 27 December 2026
