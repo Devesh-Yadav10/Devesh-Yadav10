@@ -33,12 +33,12 @@ Public pull requests authored by [@Devesh-Yadav10](https://github.com/Devesh-Yad
 
 | Metric | Last 12 months | All time |
 | :--- | ---: | ---: |
-| **Merged external pull requests** | **39** | **40** |
+| **Merged external pull requests** | **40** | **41** |
 | External pull requests opened | 84 | 88 |
-| External pull requests currently open | 42 | 43 |
+| External pull requests currently open | 41 | 42 |
 | Closed without merging | 3 | 5 |
 | Distinct external repositories with PRs | 31 | 34 |
-| Distinct external repositories with merged PRs | 18 | 19 |
+| Distinct external repositories with merged PRs | 19 | 20 |
 
 **Live GitHub evidence:** [Merged PRs in the snapshot period](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Amerged+merged%3A%3E%3D2025-12-28&type=pullrequests) · [All merged external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Amerged&type=pullrequests) · [Open external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Aopen&type=pullrequests) · [All external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10&type=pullrequests) · [Contribution activity](https://github.com/Devesh-Yadav10?tab=overview)
 
@@ -68,6 +68,7 @@ Broader GitHub activity: **100** public authored PRs (including personal reposit
 | [mohmad-dev/egypt-id-js](https://github.com/mohmad-dev/egypt-id-js) | 1 | [#89](https://github.com/mohmad-dev/egypt-id-js/pull/89) feat: add isBornInYear helper |
 | [Myparadox-creator/REGRAVA](https://github.com/Myparadox-creator/REGRAVA) | 1 | [#48](https://github.com/Myparadox-creator/REGRAVA/pull/48) fix(frontend): reset repository state and expose mobile Issue Sentinel |
 | [naborajs/birthday-bloom](https://github.com/naborajs/birthday-bloom) | 1 | [#145](https://github.com/naborajs/birthday-bloom/pull/145) fix(ui): improve share modal responsiveness and accessibility |
+| [tonydzi/agent-decision-trace](https://github.com/tonydzi/agent-decision-trace) | 1 | [#10](https://github.com/tonydzi/agent-decision-trace/pull/10) Serialize concurrent journal writes across processes |
 | [vaytechlounge/VAY-Engine](https://github.com/vaytechlounge/VAY-Engine) | 1 | [#8](https://github.com/vaytechlounge/VAY-Engine/pull/8) fix(launcher): distinguish an empty workspace from unmatched searches |
 
 Earlier merged external PRs: **1** — [view history](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Amerged+merged%3A%3C2025-12-28&type=pullrequests).
