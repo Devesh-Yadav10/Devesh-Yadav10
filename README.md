@@ -33,9 +33,9 @@ Public pull requests authored by [@Devesh-Yadav10](https://github.com/Devesh-Yad
 
 | Metric | Last 12 months | All time |
 | :--- | ---: | ---: |
-| **Merged external pull requests** | **46** | **47** |
-| External pull requests opened | 93 | 97 |
-| External pull requests currently open | 43 | 44 |
+| **Merged external pull requests** | **48** | **49** |
+| External pull requests opened | 96 | 100 |
+| External pull requests currently open | 44 | 45 |
 | Closed without merging | 4 | 6 |
 | Distinct external repositories with PRs | 31 | 34 |
 | Distinct external repositories with merged PRs | 20 | 21 |
@@ -44,7 +44,7 @@ Public pull requests authored by [@Devesh-Yadav10](https://github.com/Devesh-Yad
 
 Automatically refreshed by GitHub Actions every six hours. Open PRs and PRs targeting my own repositories do not count toward external merges. Counts reflect public GitHub records, not submissions or approvals.
 
-Broader GitHub activity: **109** public authored PRs (including personal repositories) and **28** public non-fork repositories. These are separate from the external contribution totals.
+Broader GitHub activity: **112** public authored PRs (including personal repositories) and **28** public non-fork repositories. These are separate from the external contribution totals.
 
 <details>
 <summary>Explore merged PRs by upstream project</summary>
@@ -55,6 +55,7 @@ Broader GitHub activity: **109** public authored PRs (including personal reposit
 | [saksham10arora-dotcom/ecx](https://github.com/saksham10arora-dotcom/ecx) | 5 | [#268](https://github.com/saksham10arora-dotcom/ecx/pull/268) fix(agent-sync): derive reply destination from message sender · [#266](https://github.com/saksham10arora-dotcom/ecx/pull/266) fix(hooks): recognize image messages in completion timing · [#265](https://github.com/saksham10arora-dotcom/ecx/pull/265) fix(hooks): avoid blocking completion when no tests are collected · [#264](https://github.com/saksham10arora-dotcom/ecx/pull/264) fix(agent-sync): preserve first message when mail file is created · [#263](https://github.com/saksham10arora-dotcom/ecx/pull/263) fix(memory): read correct PostCompact summary field |
 | [dhawalshankar/golang4all](https://github.com/dhawalshankar/golang4all) | 4 | [#36](https://github.com/dhawalshankar/golang4all/pull/36) test: add production route and mocked API smoke checks · [#34](https://github.com/dhawalshankar/golang4all/pull/34) fix: improve admin image upload validation and feedback · [#33](https://github.com/dhawalshankar/golang4all/pull/33) fix: retry failed admin post loading · [#32](https://github.com/dhawalshankar/golang4all/pull/32) fix: restore blog navigation on browser history changes |
 | [tonydzi/agent-decision-trace](https://github.com/tonydzi/agent-decision-trace) | 4 | [#12](https://github.com/tonydzi/agent-decision-trace/pull/12) Mask multiline YAML secret values before journal truncation · [#11](https://github.com/tonydzi/agent-decision-trace/pull/11) Preserve settings.json formatting during hook setup · [#10](https://github.com/tonydzi/agent-decision-trace/pull/10) Serialize concurrent journal writes across processes · [#9](https://github.com/tonydzi/agent-decision-trace/pull/9) Filter show cards by kind, model and date |
+| [gudakesh07/AfterFrame](https://github.com/gudakesh07/AfterFrame) | 3 | [#47](https://github.com/gudakesh07/AfterFrame/pull/47) test: cover Smart Trim tolerance boundary · [#39](https://github.com/gudakesh07/AfterFrame/pull/39) test: cover custom canvas height clamping · [#38](https://github.com/gudakesh07/AfterFrame/pull/38) test: preserve dots in versioned export filenames |
 | [PicadoLabs/build-with-ai](https://github.com/PicadoLabs/build-with-ai) | 3 | [#332](https://github.com/PicadoLabs/build-with-ai/pull/332) fix(cli): reject unknown commands before opening menu · [#331](https://github.com/PicadoLabs/build-with-ai/pull/331) fix(templates): reject unknown project keys during lint · [#321](https://github.com/PicadoLabs/build-with-ai/pull/321) fix(tests): discover test files automatically |
 | [draarivpatel-ui/sentinel-lint](https://github.com/draarivpatel-ui/sentinel-lint) | 2 | [#214](https://github.com/draarivpatel-ui/sentinel-lint/pull/214) fix(terraform): detect open security group ingress in literal lists · [#212](https://github.com/draarivpatel-ui/sentinel-lint/pull/212) feat(terraform): detect unencrypted DocumentDB clusters |
 | [tonydzi/hot-session-search](https://github.com/tonydzi/hot-session-search) | 2 | [#25](https://github.com/tonydzi/hot-session-search/pull/25) Respect explicit offsets in session timestamps · [#24](https://github.com/tonydzi/hot-session-search/pull/24) Normalize session text and search terms to NFC |
@@ -62,7 +63,6 @@ Broader GitHub activity: **109** public authored PRs (including personal reposit
 | [akosbeke/plan-says-run](https://github.com/akosbeke/plan-says-run) | 1 | [#257](https://github.com/akosbeke/plan-says-run/pull/257) fix(app): require enough days for the weekly runs (#253) |
 | [AryanPatelx/free-model-aggregator](https://github.com/AryanPatelx/free-model-aggregator) | 1 | [#111](https://github.com/AryanPatelx/free-model-aggregator/pull/111) fix: reject OpenRouter IDs without model names |
 | [gacherubini/revy-agents](https://github.com/gacherubini/revy-agents) | 1 | [#197](https://github.com/gacherubini/revy-agents/pull/197) feat: Warn when the workspace disk is almost full |
-| [gudakesh07/AfterFrame](https://github.com/gudakesh07/AfterFrame) | 1 | [#38](https://github.com/gudakesh07/AfterFrame/pull/38) test: preserve dots in versioned export filenames |
 | [kunalraha-ai/GrowthSent](https://github.com/kunalraha-ai/GrowthSent) | 1 | [#39](https://github.com/kunalraha-ai/GrowthSent/pull/39) fix(mail): use HTML preview when plain alternative is blank |
 | [mertkayacs/postkitty](https://github.com/mertkayacs/postkitty) | 1 | [#68](https://github.com/mertkayacs/postkitty/pull/68) fix: report unknown platform names in mixed slash commands |
 | [mertkayacs/tholos](https://github.com/mertkayacs/tholos) | 1 | [#104](https://github.com/mertkayacs/tholos/pull/104) fix(settings): validate model test response before reporting success |
