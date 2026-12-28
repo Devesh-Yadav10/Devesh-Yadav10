@@ -33,9 +33,9 @@ Public pull requests authored by [@Devesh-Yadav10](https://github.com/Devesh-Yad
 
 | Metric | Last 12 months | All time |
 | :--- | ---: | ---: |
-| **Merged external pull requests** | **48** | **49** |
+| **Merged external pull requests** | **49** | **50** |
 | External pull requests opened | 96 | 100 |
-| External pull requests currently open | 44 | 45 |
+| External pull requests currently open | 43 | 44 |
 | Closed without merging | 4 | 6 |
 | Distinct external repositories with PRs | 31 | 34 |
 | Distinct external repositories with merged PRs | 20 | 21 |
@@ -58,12 +58,12 @@ Broader GitHub activity: **112** public authored PRs (including personal reposit
 | [gudakesh07/AfterFrame](https://github.com/gudakesh07/AfterFrame) | 3 | [#47](https://github.com/gudakesh07/AfterFrame/pull/47) test: cover Smart Trim tolerance boundary · [#39](https://github.com/gudakesh07/AfterFrame/pull/39) test: cover custom canvas height clamping · [#38](https://github.com/gudakesh07/AfterFrame/pull/38) test: preserve dots in versioned export filenames |
 | [PicadoLabs/build-with-ai](https://github.com/PicadoLabs/build-with-ai) | 3 | [#332](https://github.com/PicadoLabs/build-with-ai/pull/332) fix(cli): reject unknown commands before opening menu · [#331](https://github.com/PicadoLabs/build-with-ai/pull/331) fix(templates): reject unknown project keys during lint · [#321](https://github.com/PicadoLabs/build-with-ai/pull/321) fix(tests): discover test files automatically |
 | [draarivpatel-ui/sentinel-lint](https://github.com/draarivpatel-ui/sentinel-lint) | 2 | [#214](https://github.com/draarivpatel-ui/sentinel-lint/pull/214) fix(terraform): detect open security group ingress in literal lists · [#212](https://github.com/draarivpatel-ui/sentinel-lint/pull/212) feat(terraform): detect unencrypted DocumentDB clusters |
+| [kunalraha-ai/GrowthSent](https://github.com/kunalraha-ai/GrowthSent) | 2 | [#42](https://github.com/kunalraha-ai/GrowthSent/pull/42) fix(mail): separate adjacent table cells in HTML-only previews · [#39](https://github.com/kunalraha-ai/GrowthSent/pull/39) fix(mail): use HTML preview when plain alternative is blank |
 | [tonydzi/hot-session-search](https://github.com/tonydzi/hot-session-search) | 2 | [#25](https://github.com/tonydzi/hot-session-search/pull/25) Respect explicit offsets in session timestamps · [#24](https://github.com/tonydzi/hot-session-search/pull/24) Normalize session text and search terms to NFC |
 | [adam-atomic-git/design-system-atomic](https://github.com/adam-atomic-git/design-system-atomic) | 1 | [#42](https://github.com/adam-atomic-git/design-system-atomic/pull/42) fix(audit): ignore quoted CSS text when detecting hardcoded values |
 | [akosbeke/plan-says-run](https://github.com/akosbeke/plan-says-run) | 1 | [#257](https://github.com/akosbeke/plan-says-run/pull/257) fix(app): require enough days for the weekly runs (#253) |
 | [AryanPatelx/free-model-aggregator](https://github.com/AryanPatelx/free-model-aggregator) | 1 | [#111](https://github.com/AryanPatelx/free-model-aggregator/pull/111) fix: reject OpenRouter IDs without model names |
 | [gacherubini/revy-agents](https://github.com/gacherubini/revy-agents) | 1 | [#197](https://github.com/gacherubini/revy-agents/pull/197) feat: Warn when the workspace disk is almost full |
-| [kunalraha-ai/GrowthSent](https://github.com/kunalraha-ai/GrowthSent) | 1 | [#39](https://github.com/kunalraha-ai/GrowthSent/pull/39) fix(mail): use HTML preview when plain alternative is blank |
 | [mertkayacs/postkitty](https://github.com/mertkayacs/postkitty) | 1 | [#68](https://github.com/mertkayacs/postkitty/pull/68) fix: report unknown platform names in mixed slash commands |
 | [mertkayacs/tholos](https://github.com/mertkayacs/tholos) | 1 | [#104](https://github.com/mertkayacs/tholos/pull/104) fix(settings): validate model test response before reporting success |
 | [mohmad-dev/egypt-id-js](https://github.com/mohmad-dev/egypt-id-js) | 1 | [#89](https://github.com/mohmad-dev/egypt-id-js/pull/89) feat: add isBornInYear helper |
