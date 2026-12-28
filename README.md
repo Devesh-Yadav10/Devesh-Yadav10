@@ -33,10 +33,10 @@ Public pull requests authored by [@Devesh-Yadav10](https://github.com/Devesh-Yad
 
 | Metric | Last 12 months | All time |
 | :--- | ---: | ---: |
-| **Merged external pull requests** | **40** | **41** |
-| External pull requests opened | 84 | 88 |
-| External pull requests currently open | 41 | 42 |
-| Closed without merging | 3 | 5 |
+| **Merged external pull requests** | **41** | **42** |
+| External pull requests opened | 88 | 92 |
+| External pull requests currently open | 43 | 44 |
+| Closed without merging | 4 | 6 |
 | Distinct external repositories with PRs | 31 | 34 |
 | Distinct external repositories with merged PRs | 19 | 20 |
 
@@ -44,7 +44,7 @@ Public pull requests authored by [@Devesh-Yadav10](https://github.com/Devesh-Yad
 
 Automatically refreshed by GitHub Actions every six hours. Open PRs and PRs targeting my own repositories do not count toward external merges. Counts reflect public GitHub records, not submissions or approvals.
 
-Broader GitHub activity: **100** public authored PRs (including personal repositories) and **28** public non-fork repositories. These are separate from the external contribution totals.
+Broader GitHub activity: **104** public authored PRs (including personal repositories) and **28** public non-fork repositories. These are separate from the external contribution totals.
 
 <details>
 <summary>Explore merged PRs by upstream project</summary>
@@ -56,6 +56,7 @@ Broader GitHub activity: **100** public authored PRs (including personal reposit
 | [PicadoLabs/build-with-ai](https://github.com/PicadoLabs/build-with-ai) | 3 | [#332](https://github.com/PicadoLabs/build-with-ai/pull/332) fix(cli): reject unknown commands before opening menu · [#331](https://github.com/PicadoLabs/build-with-ai/pull/331) fix(templates): reject unknown project keys during lint · [#321](https://github.com/PicadoLabs/build-with-ai/pull/321) fix(tests): discover test files automatically |
 | [dhawalshankar/golang4all](https://github.com/dhawalshankar/golang4all) | 2 | [#33](https://github.com/dhawalshankar/golang4all/pull/33) fix: retry failed admin post loading · [#32](https://github.com/dhawalshankar/golang4all/pull/32) fix: restore blog navigation on browser history changes |
 | [draarivpatel-ui/sentinel-lint](https://github.com/draarivpatel-ui/sentinel-lint) | 2 | [#214](https://github.com/draarivpatel-ui/sentinel-lint/pull/214) fix(terraform): detect open security group ingress in literal lists · [#212](https://github.com/draarivpatel-ui/sentinel-lint/pull/212) feat(terraform): detect unencrypted DocumentDB clusters |
+| [tonydzi/agent-decision-trace](https://github.com/tonydzi/agent-decision-trace) | 2 | [#11](https://github.com/tonydzi/agent-decision-trace/pull/11) Preserve settings.json formatting during hook setup · [#10](https://github.com/tonydzi/agent-decision-trace/pull/10) Serialize concurrent journal writes across processes |
 | [tonydzi/hot-session-search](https://github.com/tonydzi/hot-session-search) | 2 | [#25](https://github.com/tonydzi/hot-session-search/pull/25) Respect explicit offsets in session timestamps · [#24](https://github.com/tonydzi/hot-session-search/pull/24) Normalize session text and search terms to NFC |
 | [adam-atomic-git/design-system-atomic](https://github.com/adam-atomic-git/design-system-atomic) | 1 | [#42](https://github.com/adam-atomic-git/design-system-atomic/pull/42) fix(audit): ignore quoted CSS text when detecting hardcoded values |
 | [akosbeke/plan-says-run](https://github.com/akosbeke/plan-says-run) | 1 | [#257](https://github.com/akosbeke/plan-says-run/pull/257) fix(app): require enough days for the weekly runs (#253) |
@@ -68,7 +69,6 @@ Broader GitHub activity: **100** public authored PRs (including personal reposit
 | [mohmad-dev/egypt-id-js](https://github.com/mohmad-dev/egypt-id-js) | 1 | [#89](https://github.com/mohmad-dev/egypt-id-js/pull/89) feat: add isBornInYear helper |
 | [Myparadox-creator/REGRAVA](https://github.com/Myparadox-creator/REGRAVA) | 1 | [#48](https://github.com/Myparadox-creator/REGRAVA/pull/48) fix(frontend): reset repository state and expose mobile Issue Sentinel |
 | [naborajs/birthday-bloom](https://github.com/naborajs/birthday-bloom) | 1 | [#145](https://github.com/naborajs/birthday-bloom/pull/145) fix(ui): improve share modal responsiveness and accessibility |
-| [tonydzi/agent-decision-trace](https://github.com/tonydzi/agent-decision-trace) | 1 | [#10](https://github.com/tonydzi/agent-decision-trace/pull/10) Serialize concurrent journal writes across processes |
 | [vaytechlounge/VAY-Engine](https://github.com/vaytechlounge/VAY-Engine) | 1 | [#8](https://github.com/vaytechlounge/VAY-Engine/pull/8) fix(launcher): distinguish an empty workspace from unmatched searches |
 
 Earlier merged external PRs: **1** — [view history](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Amerged+merged%3A%3C2025-12-28&type=pullrequests).
