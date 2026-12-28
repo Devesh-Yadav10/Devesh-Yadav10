@@ -33,18 +33,18 @@ Public pull requests authored by [@Devesh-Yadav10](https://github.com/Devesh-Yad
 
 | Metric | Last 12 months | All time |
 | :--- | ---: | ---: |
-| **Merged external pull requests** | **49** | **50** |
-| External pull requests opened | 96 | 100 |
-| External pull requests currently open | 43 | 44 |
+| **Merged external pull requests** | **53** | **54** |
+| External pull requests opened | 112 | 116 |
+| External pull requests currently open | 55 | 56 |
 | Closed without merging | 4 | 6 |
-| Distinct external repositories with PRs | 31 | 34 |
-| Distinct external repositories with merged PRs | 20 | 21 |
+| Distinct external repositories with PRs | 32 | 35 |
+| Distinct external repositories with merged PRs | 22 | 23 |
 
 **Live GitHub evidence:** [Merged PRs in the snapshot period](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Amerged+merged%3A%3E%3D2025-12-28&type=pullrequests) · [All merged external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Amerged&type=pullrequests) · [Open external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Aopen&type=pullrequests) · [All external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10&type=pullrequests) · [Contribution activity](https://github.com/Devesh-Yadav10?tab=overview)
 
 Automatically refreshed by GitHub Actions every six hours. Open PRs and PRs targeting my own repositories do not count toward external merges. Counts reflect public GitHub records, not submissions or approvals.
 
-Broader GitHub activity: **112** public authored PRs (including personal repositories) and **28** public non-fork repositories. These are separate from the external contribution totals.
+Broader GitHub activity: **128** public authored PRs (including personal repositories) and **28** public non-fork repositories. These are separate from the external contribution totals.
 
 <details>
 <summary>Explore merged PRs by upstream project</summary>
@@ -55,18 +55,20 @@ Broader GitHub activity: **112** public authored PRs (including personal reposit
 | [saksham10arora-dotcom/ecx](https://github.com/saksham10arora-dotcom/ecx) | 5 | [#268](https://github.com/saksham10arora-dotcom/ecx/pull/268) fix(agent-sync): derive reply destination from message sender · [#266](https://github.com/saksham10arora-dotcom/ecx/pull/266) fix(hooks): recognize image messages in completion timing · [#265](https://github.com/saksham10arora-dotcom/ecx/pull/265) fix(hooks): avoid blocking completion when no tests are collected · [#264](https://github.com/saksham10arora-dotcom/ecx/pull/264) fix(agent-sync): preserve first message when mail file is created · [#263](https://github.com/saksham10arora-dotcom/ecx/pull/263) fix(memory): read correct PostCompact summary field |
 | [dhawalshankar/golang4all](https://github.com/dhawalshankar/golang4all) | 4 | [#36](https://github.com/dhawalshankar/golang4all/pull/36) test: add production route and mocked API smoke checks · [#34](https://github.com/dhawalshankar/golang4all/pull/34) fix: improve admin image upload validation and feedback · [#33](https://github.com/dhawalshankar/golang4all/pull/33) fix: retry failed admin post loading · [#32](https://github.com/dhawalshankar/golang4all/pull/32) fix: restore blog navigation on browser history changes |
 | [tonydzi/agent-decision-trace](https://github.com/tonydzi/agent-decision-trace) | 4 | [#12](https://github.com/tonydzi/agent-decision-trace/pull/12) Mask multiline YAML secret values before journal truncation · [#11](https://github.com/tonydzi/agent-decision-trace/pull/11) Preserve settings.json formatting during hook setup · [#10](https://github.com/tonydzi/agent-decision-trace/pull/10) Serialize concurrent journal writes across processes · [#9](https://github.com/tonydzi/agent-decision-trace/pull/9) Filter show cards by kind, model and date |
+| [draarivpatel-ui/sentinel-lint](https://github.com/draarivpatel-ui/sentinel-lint) | 3 | [#266](https://github.com/draarivpatel-ui/sentinel-lint/pull/266) feat(terraform): detect disabled CloudTrail log validation · [#214](https://github.com/draarivpatel-ui/sentinel-lint/pull/214) fix(terraform): detect open security group ingress in literal lists · [#212](https://github.com/draarivpatel-ui/sentinel-lint/pull/212) feat(terraform): detect unencrypted DocumentDB clusters |
 | [gudakesh07/AfterFrame](https://github.com/gudakesh07/AfterFrame) | 3 | [#47](https://github.com/gudakesh07/AfterFrame/pull/47) test: cover Smart Trim tolerance boundary · [#39](https://github.com/gudakesh07/AfterFrame/pull/39) test: cover custom canvas height clamping · [#38](https://github.com/gudakesh07/AfterFrame/pull/38) test: preserve dots in versioned export filenames |
 | [PicadoLabs/build-with-ai](https://github.com/PicadoLabs/build-with-ai) | 3 | [#332](https://github.com/PicadoLabs/build-with-ai/pull/332) fix(cli): reject unknown commands before opening menu · [#331](https://github.com/PicadoLabs/build-with-ai/pull/331) fix(templates): reject unknown project keys during lint · [#321](https://github.com/PicadoLabs/build-with-ai/pull/321) fix(tests): discover test files automatically |
-| [draarivpatel-ui/sentinel-lint](https://github.com/draarivpatel-ui/sentinel-lint) | 2 | [#214](https://github.com/draarivpatel-ui/sentinel-lint/pull/214) fix(terraform): detect open security group ingress in literal lists · [#212](https://github.com/draarivpatel-ui/sentinel-lint/pull/212) feat(terraform): detect unencrypted DocumentDB clusters |
 | [kunalraha-ai/GrowthSent](https://github.com/kunalraha-ai/GrowthSent) | 2 | [#42](https://github.com/kunalraha-ai/GrowthSent/pull/42) fix(mail): separate adjacent table cells in HTML-only previews · [#39](https://github.com/kunalraha-ai/GrowthSent/pull/39) fix(mail): use HTML preview when plain alternative is blank |
+| [mohmad-dev/egypt-id-js](https://github.com/mohmad-dev/egypt-id-js) | 2 | [#103](https://github.com/mohmad-dev/egypt-id-js/pull/103) ci: report test coverage and enforce regression thresholds · [#89](https://github.com/mohmad-dev/egypt-id-js/pull/89) feat: add isBornInYear helper |
 | [tonydzi/hot-session-search](https://github.com/tonydzi/hot-session-search) | 2 | [#25](https://github.com/tonydzi/hot-session-search/pull/25) Respect explicit offsets in session timestamps · [#24](https://github.com/tonydzi/hot-session-search/pull/24) Normalize session text and search terms to NFC |
 | [adam-atomic-git/design-system-atomic](https://github.com/adam-atomic-git/design-system-atomic) | 1 | [#42](https://github.com/adam-atomic-git/design-system-atomic/pull/42) fix(audit): ignore quoted CSS text when detecting hardcoded values |
 | [akosbeke/plan-says-run](https://github.com/akosbeke/plan-says-run) | 1 | [#257](https://github.com/akosbeke/plan-says-run/pull/257) fix(app): require enough days for the weekly runs (#253) |
 | [AryanPatelx/free-model-aggregator](https://github.com/AryanPatelx/free-model-aggregator) | 1 | [#111](https://github.com/AryanPatelx/free-model-aggregator/pull/111) fix: reject OpenRouter IDs without model names |
 | [gacherubini/revy-agents](https://github.com/gacherubini/revy-agents) | 1 | [#197](https://github.com/gacherubini/revy-agents/pull/197) feat: Warn when the workspace disk is almost full |
+| [Leoooo07/PaisePair](https://github.com/Leoooo07/PaisePair) | 1 | [#2](https://github.com/Leoooo07/PaisePair/pull/2) Keep party search results with repeated spaces |
+| [Leoooo07/StatementCheck](https://github.com/Leoooo07/StatementCheck) | 1 | [#2](https://github.com/Leoooo07/StatementCheck/pull/2) Find transactions by either supported date format |
 | [mertkayacs/postkitty](https://github.com/mertkayacs/postkitty) | 1 | [#68](https://github.com/mertkayacs/postkitty/pull/68) fix: report unknown platform names in mixed slash commands |
 | [mertkayacs/tholos](https://github.com/mertkayacs/tholos) | 1 | [#104](https://github.com/mertkayacs/tholos/pull/104) fix(settings): validate model test response before reporting success |
-| [mohmad-dev/egypt-id-js](https://github.com/mohmad-dev/egypt-id-js) | 1 | [#89](https://github.com/mohmad-dev/egypt-id-js/pull/89) feat: add isBornInYear helper |
 | [Myparadox-creator/REGRAVA](https://github.com/Myparadox-creator/REGRAVA) | 1 | [#48](https://github.com/Myparadox-creator/REGRAVA/pull/48) fix(frontend): reset repository state and expose mobile Issue Sentinel |
 | [naborajs/birthday-bloom](https://github.com/naborajs/birthday-bloom) | 1 | [#145](https://github.com/naborajs/birthday-bloom/pull/145) fix(ui): improve share modal responsiveness and accessibility |
 | [sujay2306/mcp-orbit](https://github.com/sujay2306/mcp-orbit) | 1 | [#72](https://github.com/sujay2306/mcp-orbit/pull/72) Dashboard: follow the system theme on first visit |
