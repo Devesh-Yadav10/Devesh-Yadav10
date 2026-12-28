@@ -33,10 +33,10 @@ Public pull requests authored by [@Devesh-Yadav10](https://github.com/Devesh-Yad
 
 | Metric | Last 12 months | All time |
 | :--- | ---: | ---: |
-| **Merged external pull requests** | **53** | **54** |
-| External pull requests opened | 116 | 120 |
-| External pull requests currently open | 59 | 60 |
-| Closed without merging | 4 | 6 |
+| **Merged external pull requests** | **59** | **60** |
+| External pull requests opened | 118 | 122 |
+| External pull requests currently open | 54 | 55 |
+| Closed without merging | 5 | 7 |
 | Distinct external repositories with PRs | 32 | 35 |
 | Distinct external repositories with merged PRs | 22 | 23 |
 
@@ -44,7 +44,7 @@ Public pull requests authored by [@Devesh-Yadav10](https://github.com/Devesh-Yad
 
 Automatically refreshed by GitHub Actions every six hours. Open PRs and PRs targeting my own repositories do not count toward external merges. Counts reflect public GitHub records, not submissions or approvals.
 
-Broader GitHub activity: **132** public authored PRs (including personal repositories) and **28** public non-fork repositories. These are separate from the external contribution totals.
+Broader GitHub activity: **134** public authored PRs (including personal repositories) and **28** public non-fork repositories. These are separate from the external contribution totals.
 
 <details>
 <summary>Explore merged PRs by upstream project</summary>
@@ -52,6 +52,7 @@ Broader GitHub activity: **132** public authored PRs (including personal reposit
 | Upstream repository | Merged PRs | Contributions |
 | :--- | ---: | :--- |
 | [clean09/loopscope](https://github.com/clean09/loopscope) | 13 | [#41](https://github.com/clean09/loopscope/pull/41) Add Kaleidoscope shader effect · [#39](https://github.com/clean09/loopscope/pull/39) Add optional FPS counter with persistent setting · [#38](https://github.com/clean09/loopscope/pull/38) feat: add Word Pulse effect · [#37](https://github.com/clean09/loopscope/pull/37) feat: add audio-reactive Starfield effect · [#36](https://github.com/clean09/loopscope/pull/36) feat: add Spectrum Mountains effect · [#35](https://github.com/clean09/loopscope/pull/35) feat: add LED Grid spectrum effect · [#34](https://github.com/clean09/loopscope/pull/34) feat: add Lissajous scope effect · [#33](https://github.com/clean09/loopscope/pull/33) feat: add Beat Bounce visualizer effect · [#32](https://github.com/clean09/loopscope/pull/32) feat: add keyboard shortcuts for effect selection · [#31](https://github.com/clean09/loopscope/pull/31) fix(ui): keep the deck on screen and docked on phones · [#29](https://github.com/clean09/loopscope/pull/29) fix(a11y): announce active effects and playback state to screen readers · [#27](https://github.com/clean09/loopscope/pull/27) fix: recover playback from unplayable music files · [#26](https://github.com/clean09/loopscope/pull/26) fix: prevent global keyboard shortcuts from overriding native controls |
+| [gacherubini/revy-agents](https://github.com/gacherubini/revy-agents) | 7 | [#264](https://github.com/gacherubini/revy-agents/pull/264) Translate the desktop development guide into English · [#263](https://github.com/gacherubini/revy-agents/pull/263) Keep routine context when opening Change chat · [#262](https://github.com/gacherubini/revy-agents/pull/262) Translate the Google sign-in README into English · [#261](https://github.com/gacherubini/revy-agents/pull/261) Retry complete pytest failures by exact test ID · [#246](https://github.com/gacherubini/revy-agents/pull/246) Warn when pasted chat text exceeds the composer limit · [#245](https://github.com/gacherubini/revy-agents/pull/245) Refresh memory on edit and forget conflicts · [#197](https://github.com/gacherubini/revy-agents/pull/197) feat: Warn when the workspace disk is almost full |
 | [saksham10arora-dotcom/ecx](https://github.com/saksham10arora-dotcom/ecx) | 5 | [#268](https://github.com/saksham10arora-dotcom/ecx/pull/268) fix(agent-sync): derive reply destination from message sender · [#266](https://github.com/saksham10arora-dotcom/ecx/pull/266) fix(hooks): recognize image messages in completion timing · [#265](https://github.com/saksham10arora-dotcom/ecx/pull/265) fix(hooks): avoid blocking completion when no tests are collected · [#264](https://github.com/saksham10arora-dotcom/ecx/pull/264) fix(agent-sync): preserve first message when mail file is created · [#263](https://github.com/saksham10arora-dotcom/ecx/pull/263) fix(memory): read correct PostCompact summary field |
 | [dhawalshankar/golang4all](https://github.com/dhawalshankar/golang4all) | 4 | [#36](https://github.com/dhawalshankar/golang4all/pull/36) test: add production route and mocked API smoke checks · [#34](https://github.com/dhawalshankar/golang4all/pull/34) fix: improve admin image upload validation and feedback · [#33](https://github.com/dhawalshankar/golang4all/pull/33) fix: retry failed admin post loading · [#32](https://github.com/dhawalshankar/golang4all/pull/32) fix: restore blog navigation on browser history changes |
 | [tonydzi/agent-decision-trace](https://github.com/tonydzi/agent-decision-trace) | 4 | [#12](https://github.com/tonydzi/agent-decision-trace/pull/12) Mask multiline YAML secret values before journal truncation · [#11](https://github.com/tonydzi/agent-decision-trace/pull/11) Preserve settings.json formatting during hook setup · [#10](https://github.com/tonydzi/agent-decision-trace/pull/10) Serialize concurrent journal writes across processes · [#9](https://github.com/tonydzi/agent-decision-trace/pull/9) Filter show cards by kind, model and date |
@@ -64,7 +65,6 @@ Broader GitHub activity: **132** public authored PRs (including personal reposit
 | [adam-atomic-git/design-system-atomic](https://github.com/adam-atomic-git/design-system-atomic) | 1 | [#42](https://github.com/adam-atomic-git/design-system-atomic/pull/42) fix(audit): ignore quoted CSS text when detecting hardcoded values |
 | [akosbeke/plan-says-run](https://github.com/akosbeke/plan-says-run) | 1 | [#257](https://github.com/akosbeke/plan-says-run/pull/257) fix(app): require enough days for the weekly runs (#253) |
 | [AryanPatelx/free-model-aggregator](https://github.com/AryanPatelx/free-model-aggregator) | 1 | [#111](https://github.com/AryanPatelx/free-model-aggregator/pull/111) fix: reject OpenRouter IDs without model names |
-| [gacherubini/revy-agents](https://github.com/gacherubini/revy-agents) | 1 | [#197](https://github.com/gacherubini/revy-agents/pull/197) feat: Warn when the workspace disk is almost full |
 | [Leoooo07/PaisePair](https://github.com/Leoooo07/PaisePair) | 1 | [#2](https://github.com/Leoooo07/PaisePair/pull/2) Keep party search results with repeated spaces |
 | [Leoooo07/StatementCheck](https://github.com/Leoooo07/StatementCheck) | 1 | [#2](https://github.com/Leoooo07/StatementCheck/pull/2) Find transactions by either supported date format |
 | [mertkayacs/postkitty](https://github.com/mertkayacs/postkitty) | 1 | [#68](https://github.com/mertkayacs/postkitty/pull/68) fix: report unknown platform names in mixed slash commands |
