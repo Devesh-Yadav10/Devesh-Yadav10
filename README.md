@@ -34,8 +34,8 @@ Public pull requests authored by [@Devesh-Yadav10](https://github.com/Devesh-Yad
 | Metric | Last 12 months | All time |
 | :--- | ---: | ---: |
 | **Merged external pull requests** | **75** | **76** |
-| External pull requests opened | 138 | 142 |
-| External pull requests currently open | 58 | 59 |
+| External pull requests opened | 140 | 144 |
+| External pull requests currently open | 60 | 61 |
 | Closed without merging | 5 | 7 |
 | Distinct external repositories with PRs | 35 | 38 |
 | Distinct external repositories with merged PRs | 25 | 26 |
@@ -44,7 +44,7 @@ Public pull requests authored by [@Devesh-Yadav10](https://github.com/Devesh-Yad
 
 Automatically refreshed by GitHub Actions every six hours. Open PRs and PRs targeting my own repositories do not count toward external merges. Counts reflect public GitHub records, not submissions or approvals.
 
-Broader GitHub activity: **154** public authored PRs (including personal repositories) and **28** public non-fork repositories. These are separate from the external contribution totals.
+Broader GitHub activity: **156** public authored PRs (including personal repositories) and **28** public non-fork repositories. These are separate from the external contribution totals.
 
 <details>
 <summary>Explore merged PRs by upstream project</summary>
