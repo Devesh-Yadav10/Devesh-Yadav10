@@ -33,18 +33,18 @@ Public pull requests authored by [@Devesh-Yadav10](https://github.com/Devesh-Yad
 
 | Metric | Last 12 months | All time |
 | :--- | ---: | ---: |
-| **Merged external pull requests** | **74** | **75** |
-| External pull requests opened | 128 | 132 |
-| External pull requests currently open | 49 | 50 |
+| **Merged external pull requests** | **75** | **76** |
+| External pull requests opened | 138 | 142 |
+| External pull requests currently open | 58 | 59 |
 | Closed without merging | 5 | 7 |
 | Distinct external repositories with PRs | 35 | 38 |
-| Distinct external repositories with merged PRs | 24 | 25 |
+| Distinct external repositories with merged PRs | 25 | 26 |
 
 **Live GitHub evidence:** [Merged PRs in the snapshot period](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Amerged+merged%3A%3E%3D2025-12-29&type=pullrequests) · [All merged external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Amerged&type=pullrequests) · [Open external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Aopen&type=pullrequests) · [All external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10&type=pullrequests) · [Contribution activity](https://github.com/Devesh-Yadav10?tab=overview)
 
 Automatically refreshed by GitHub Actions every six hours. Open PRs and PRs targeting my own repositories do not count toward external merges. Counts reflect public GitHub records, not submissions or approvals.
 
-Broader GitHub activity: **144** public authored PRs (including personal repositories) and **28** public non-fork repositories. These are separate from the external contribution totals.
+Broader GitHub activity: **154** public authored PRs (including personal repositories) and **28** public non-fork repositories. These are separate from the external contribution totals.
 
 <details>
 <summary>Explore merged PRs by upstream project</summary>
@@ -67,6 +67,7 @@ Broader GitHub activity: **144** public authored PRs (including personal reposit
 | [adam-atomic-git/design-system-atomic](https://github.com/adam-atomic-git/design-system-atomic) | 1 | [#42](https://github.com/adam-atomic-git/design-system-atomic/pull/42) fix(audit): ignore quoted CSS text when detecting hardcoded values |
 | [akosbeke/plan-says-run](https://github.com/akosbeke/plan-says-run) | 1 | [#257](https://github.com/akosbeke/plan-says-run/pull/257) fix(app): require enough days for the weekly runs (#253) |
 | [AryanPatelx/free-model-aggregator](https://github.com/AryanPatelx/free-model-aggregator) | 1 | [#111](https://github.com/AryanPatelx/free-model-aggregator/pull/111) fix: reject OpenRouter IDs without model names |
+| [javadzareei/review-ledger](https://github.com/javadzareei/review-ledger) | 1 | [#126](https://github.com/javadzareei/review-ledger/pull/126) fix: distinguish dotted code references from credentials |
 | [Leoooo07/PaisePair](https://github.com/Leoooo07/PaisePair) | 1 | [#2](https://github.com/Leoooo07/PaisePair/pull/2) Keep party search results with repeated spaces |
 | [Leoooo07/StatementCheck](https://github.com/Leoooo07/StatementCheck) | 1 | [#2](https://github.com/Leoooo07/StatementCheck/pull/2) Find transactions by either supported date format |
 | [mertkayacs/postkitty](https://github.com/mertkayacs/postkitty) | 1 | [#68](https://github.com/mertkayacs/postkitty/pull/68) fix: report unknown platform names in mixed slash commands |
