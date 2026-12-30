@@ -33,18 +33,18 @@ Public pull requests authored by [@Devesh-Yadav10](https://github.com/Devesh-Yad
 
 | Metric | Last 12 months | All time |
 | :--- | ---: | ---: |
-| **Merged external pull requests** | **120** | **121** |
-| External pull requests opened | 178 | 182 |
-| External pull requests currently open | 52 | 53 |
+| **Merged external pull requests** | **124** | **125** |
+| External pull requests opened | 190 | 194 |
+| External pull requests currently open | 60 | 61 |
 | Closed without merging | 6 | 8 |
-| Distinct external repositories with PRs | 42 | 45 |
-| Distinct external repositories with merged PRs | 31 | 32 |
+| Distinct external repositories with PRs | 45 | 48 |
+| Distinct external repositories with merged PRs | 33 | 34 |
 
 **Live GitHub evidence:** [Merged PRs in the snapshot period](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Amerged+merged%3A%3E%3D2025-12-30&type=pullrequests) · [All merged external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Amerged&type=pullrequests) · [Open external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Aopen&type=pullrequests) · [All external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10&type=pullrequests) · [Contribution activity](https://github.com/Devesh-Yadav10?tab=overview)
 
 Automatically refreshed by GitHub Actions every six hours. Open PRs and PRs targeting my own repositories do not count toward external merges. Counts reflect public GitHub records, not submissions or approvals.
 
-Broader GitHub activity: **194** public authored PRs (including personal repositories) and **29** public non-fork repositories. These are separate from the external contribution totals.
+Broader GitHub activity: **206** public authored PRs (including personal repositories) and **29** public non-fork repositories. These are separate from the external contribution totals.
 
 <details>
 <summary>Explore merged PRs by upstream project</summary>
@@ -67,6 +67,8 @@ Broader GitHub activity: **194** public authored PRs (including personal reposit
 | [kabaruday/paper-first-desk](https://github.com/kabaruday/paper-first-desk) | 2 | [#17](https://github.com/kabaruday/paper-first-desk/pull/17) fix: reject invalid backtest transaction costs · [#16](https://github.com/kabaruday/paper-first-desk/pull/16) fix: report public data fetch failures |
 | [kunalraha-ai/GrowthSent](https://github.com/kunalraha-ai/GrowthSent) | 2 | [#42](https://github.com/kunalraha-ai/GrowthSent/pull/42) fix(mail): separate adjacent table cells in HTML-only previews · [#39](https://github.com/kunalraha-ai/GrowthSent/pull/39) fix(mail): use HTML preview when plain alternative is blank |
 | [naborajs/birthday-bloom](https://github.com/naborajs/birthday-bloom) | 2 | [#163](https://github.com/naborajs/birthday-bloom/pull/163) fix(media): handle direct video URLs and playback fallback · [#145](https://github.com/naborajs/birthday-bloom/pull/145) fix(ui): improve share modal responsiveness and accessibility |
+| [Sanjays2402/raft](https://github.com/Sanjays2402/raft) | 2 | [#10](https://github.com/Sanjays2402/raft/pull/10) fix: require current term commit before serving reads · [#9](https://github.com/Sanjays2402/raft/pull/9) fix: display leader marker in status line |
+| [uniqueopensource/need](https://github.com/uniqueopensource/need) | 2 | [#28](https://github.com/uniqueopensource/need/pull/28) Add a Python console command for Need · [#27](https://github.com/uniqueopensource/need/pull/27) Report missing local provider permissions in doctor |
 | [adam-atomic-git/design-system-atomic](https://github.com/adam-atomic-git/design-system-atomic) | 1 | [#42](https://github.com/adam-atomic-git/design-system-atomic/pull/42) fix(audit): ignore quoted CSS text when detecting hardcoded values |
 | [akosbeke/plan-says-run](https://github.com/akosbeke/plan-says-run) | 1 | [#257](https://github.com/akosbeke/plan-says-run/pull/257) fix(app): require enough days for the weekly runs (#253) |
 | [AryanPatelx/free-model-aggregator](https://github.com/AryanPatelx/free-model-aggregator) | 1 | [#111](https://github.com/AryanPatelx/free-model-aggregator/pull/111) fix: reject OpenRouter IDs without model names |
