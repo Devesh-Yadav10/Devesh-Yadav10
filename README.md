@@ -6,6 +6,18 @@ I build systems that connect reliable backend infrastructure with practical AI a
 
 [Portfolio](https://portfolio-v3-one-mauve.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/devesh-yadav-a51b82290/) · [Email](mailto:devesh.extras10@gmail.com) · [Repositories](https://github.com/Devesh-Yadav10?tab=repositories) · [Contribution history](https://github.com/Devesh-Yadav10?tab=overview)
 
+## Selected engineering projects
+
+| Project | Engineering focus |
+| :--- | :--- |
+| **[SuiteSentry](https://github.com/Devesh-Yadav10/SuiteSentry)** — CI test inventory | Python CLI that compares JUnit XML across shards. The [example](https://github.com/Devesh-Yadav10/SuiteSentry/tree/main/examples) shows how three tests can remain three while one disappears and another becomes skipped. [CI](https://github.com/Devesh-Yadav10/SuiteSentry/actions/workflows/tests.yml) · [First issues](https://github.com/Devesh-Yadav10/SuiteSentry/issues?q=is%3Aopen+label%3A%22good+first+issue%22) |
+| **[QueueForge](https://github.com/Devesh-Yadav10/QueueForge)** — distributed job processing | Java 21, Spring Boot, PostgreSQL, Redis Streams, React. Worker leases, crash recovery, idempotent submission, retries, dead-letter jobs, and recurring schedules. [Live demo](https://queueforge-devesh.onrender.com/) · [First issues](https://github.com/Devesh-Yadav10/QueueForge/issues?q=is%3Aopen+label%3A%22good+first+issue%22) · [CI](https://github.com/Devesh-Yadav10/QueueForge/actions/workflows/ci.yml) |
+| **[FormForge](https://github.com/Devesh-Yadav10/FormForge)** — dynamic form and workflow engine | TypeScript, Express, PostgreSQL, React. Graph-based branching, cycle detection, a custom rule interpreter, immutable versions, optimistic locking, and idempotent submissions. [Hosted app](https://formforge-indol.vercel.app/) · [Interactive demo](https://devesh-yadav10.github.io/FormForge/) |
+| **[DataForge](https://github.com/Devesh-Yadav10/dataforge)** — real-time voice AI assistant | TypeScript, LiveKit, Deepgram, Gemini, Groq, Rime. Interruption-safe conversational turns, generation fencing and tests for stale asynchronous results. |
+| **[Deskline AI](https://github.com/Devesh-Yadav10/Deskline-AI)** — HR/IT helpdesk agent demo | FastAPI, LangGraph, ChromaDB, MCP, PostgreSQL. Bounded agent routing, grounded policy retrieval, explicit confirmation for mock tickets, and restricted database access. Uses synthetic data. |
+| **[NAVIGATE 2.0](https://github.com/Devesh-Yadav10/Dead-Reckoning)** — AI-assisted dead reckoning | Python, PyTorch, inertial sensors and a 15-state error-state EKF. Explores vehicle localization during GNSS outages using neural inference and road geometry. [Collaboration repository](https://github.com/MukulN7/NAVIGATE_2.0) |
+| **[ProdPilot](https://github.com/Devesh-Yadav10/ProdPilot)** — PR risk analysis demo | Python AST analysis for N+1 query patterns, deterministic impact estimates using synthetic metrics, optional LLM summaries, and GitHub webhook integration. |
+
 ## Open source
 
 I contribute fixes, features, and regression tests to public projects in developer tooling, AI infrastructure, application security, accessibility, and frontend/backend reliability. I focus on clear reproduction steps, focused changes, and verification that maintainers can review. Where applicable, PR descriptions document AI assistance and verification limitations.
@@ -95,17 +107,6 @@ Earlier merged external PRs: **1** — [view history](https://github.com/search?
 </details>
 
 <!-- OSS-STATS:END -->
-
-## Selected engineering projects
-
-| Project | Engineering focus |
-| :--- | :--- |
-| **[QueueForge](https://github.com/Devesh-Yadav10/QueueForge)** — distributed job processing | Java 21, Spring Boot, PostgreSQL, Redis Streams, React. Worker leases, crash recovery, idempotent submission, retries, dead-letter jobs, and recurring schedules. [CI](https://github.com/Devesh-Yadav10/QueueForge/actions/workflows/ci.yml) |
-| **[FormForge](https://github.com/Devesh-Yadav10/FormForge)** — dynamic form and workflow engine | TypeScript, Express, PostgreSQL, React. Graph-based branching, cycle detection, a custom rule interpreter, immutable versions, optimistic locking, and idempotent submissions. [Hosted app](https://formforge-indol.vercel.app/) · [Interactive demo](https://devesh-yadav10.github.io/FormForge/) |
-| **[DataForge](https://github.com/Devesh-Yadav10/dataforge)** — real-time voice AI assistant | TypeScript, LiveKit, Deepgram, Gemini, Groq, Rime. Interruption-safe conversational turns, generation fencing and tests for stale asynchronous results. |
-| **[Deskline AI](https://github.com/Devesh-Yadav10/Deskline-AI)** — HR/IT helpdesk agent demo | FastAPI, LangGraph, ChromaDB, MCP, PostgreSQL. Bounded agent routing, grounded policy retrieval, explicit confirmation for mock tickets, and restricted database access. Uses synthetic data. |
-| **[NAVIGATE 2.0](https://github.com/Devesh-Yadav10/Dead-Reckoning)** — AI-assisted dead reckoning | Python, PyTorch, inertial sensors and a 15-state error-state EKF. Explores vehicle localization during GNSS outages using neural inference and road geometry. [Collaboration repository](https://github.com/MukulN7/NAVIGATE_2.0) |
-| **[ProdPilot](https://github.com/Devesh-Yadav10/ProdPilot)** — PR risk analysis demo | Python AST analysis for N+1 query patterns, deterministic impact estimates using synthetic metrics, optional LLM summaries, and GitHub webhook integration. |
 
 More projects: [Booking Agent](https://github.com/Devesh-Yadav10/Booking-specialist-triage-agent) · [Atlas Scholarship Intelligence](https://github.com/Devesh-Yadav10/Scholarship-Intelligence-Crawler) · [ShopSphere](https://github.com/Devesh-Yadav10/e-commerce-website)
 
