@@ -33,12 +33,12 @@ Public pull requests authored by [@Devesh-Yadav10](https://github.com/Devesh-Yad
 
 | Metric | Last 12 months | All time |
 | :--- | ---: | ---: |
-| **Merged external pull requests** | **152** | **153** |
+| **Merged external pull requests** | **156** | **157** |
 | External pull requests opened | 224 | 228 |
-| External pull requests currently open | 63 | 64 |
+| External pull requests currently open | 59 | 60 |
 | Closed without merging | 9 | 11 |
 | Distinct external repositories with PRs | 52 | 55 |
-| Distinct external repositories with merged PRs | 35 | 36 |
+| Distinct external repositories with merged PRs | 38 | 39 |
 
 **Live GitHub evidence:** [Merged PRs in the snapshot period](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Amerged+merged%3A%3E%3D2025-12-31&type=pullrequests) · [All merged external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Amerged&type=pullrequests) · [Open external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Aopen&type=pullrequests) · [All external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10&type=pullrequests) · [Contribution activity](https://github.com/Devesh-Yadav10?tab=overview)
 
@@ -69,6 +69,7 @@ Broader GitHub activity: **240** public authored PRs (including personal reposit
 | [naborajs/birthday-bloom](https://github.com/naborajs/birthday-bloom) | 3 | [#204](https://github.com/naborajs/birthday-bloom/pull/204) test: cover extended family relationships in customization matrix · [#163](https://github.com/naborajs/birthday-bloom/pull/163) fix(media): handle direct video URLs and playback fallback · [#145](https://github.com/naborajs/birthday-bloom/pull/145) fix(ui): improve share modal responsiveness and accessibility |
 | [kabaruday/paper-first-desk](https://github.com/kabaruday/paper-first-desk) | 2 | [#17](https://github.com/kabaruday/paper-first-desk/pull/17) fix: reject invalid backtest transaction costs · [#16](https://github.com/kabaruday/paper-first-desk/pull/16) fix: report public data fetch failures |
 | [kunalraha-ai/GrowthSent](https://github.com/kunalraha-ai/GrowthSent) | 2 | [#42](https://github.com/kunalraha-ai/GrowthSent/pull/42) fix(mail): separate adjacent table cells in HTML-only previews · [#39](https://github.com/kunalraha-ai/GrowthSent/pull/39) fix(mail): use HTML preview when plain alternative is blank |
+| [OMD-123/failsweep](https://github.com/OMD-123/failsweep) | 2 | [#20](https://github.com/OMD-123/failsweep/pull/20) Accept patience and test-timeout flags during replay · [#19](https://github.com/OMD-123/failsweep/pull/19) Normalize repeated VALUES rows without a following space |
 | [Rugved-dev18/TerraVektor](https://github.com/Rugved-dev18/TerraVektor) | 2 | [#28](https://github.com/Rugved-dev18/TerraVektor/pull/28) fix(api): validate Sentinel-2 GeoJSON polygons before cache lookup · [#27](https://github.com/Rugved-dev18/TerraVektor/pull/27) fix(parser): include the full end month in date ranges |
 | [Sanjays2402/raft](https://github.com/Sanjays2402/raft) | 2 | [#10](https://github.com/Sanjays2402/raft/pull/10) fix: require current term commit before serving reads · [#9](https://github.com/Sanjays2402/raft/pull/9) fix: display leader marker in status line |
 | [adam-atomic-git/design-system-atomic](https://github.com/adam-atomic-git/design-system-atomic) | 1 | [#42](https://github.com/adam-atomic-git/design-system-atomic/pull/42) fix(audit): ignore quoted CSS text when detecting hardcoded values |
@@ -81,6 +82,8 @@ Broader GitHub activity: **240** public authored PRs (including personal reposit
 | [maisamakife1-ai/obj-preflight](https://github.com/maisamakife1-ai/obj-preflight) | 1 | [#33](https://github.com/maisamakife1-ai/obj-preflight/pull/33) Test binary STL with a solid header |
 | [mertkayacs/postkitty](https://github.com/mertkayacs/postkitty) | 1 | [#68](https://github.com/mertkayacs/postkitty/pull/68) fix: report unknown platform names in mixed slash commands |
 | [mertkayacs/tholos](https://github.com/mertkayacs/tholos) | 1 | [#104](https://github.com/mertkayacs/tholos/pull/104) fix(settings): validate model test response before reporting success |
+| [modelpath-dev/Distill](https://github.com/modelpath-dev/Distill) | 1 | [#203](https://github.com/modelpath-dev/Distill/pull/203) Test unsuccessful and unterminated Responses streams at the proxy boundary |
+| [modelpath-dev/ShieldPrompt](https://github.com/modelpath-dev/ShieldPrompt) | 1 | [#83](https://github.com/modelpath-dev/ShieldPrompt/pull/83) Keep CLI security tests runnable without Windows symlink privileges |
 | [Myparadox-creator/REGRAVA](https://github.com/Myparadox-creator/REGRAVA) | 1 | [#48](https://github.com/Myparadox-creator/REGRAVA/pull/48) fix(frontend): reset repository state and expose mobile Issue Sentinel |
 | [sujay2306/mcp-orbit](https://github.com/sujay2306/mcp-orbit) | 1 | [#72](https://github.com/sujay2306/mcp-orbit/pull/72) Dashboard: follow the system theme on first visit |
 | [vaytechlounge/VAY-Engine](https://github.com/vaytechlounge/VAY-Engine) | 1 | [#8](https://github.com/vaytechlounge/VAY-Engine/pull/8) fix(launcher): distinguish an empty workspace from unmatched searches |
