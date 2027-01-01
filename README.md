@@ -41,24 +41,24 @@ Each link provides the upstream discussion, implementation and verification reco
 
 <!-- OSS-STATS:START -->
 
-#### Contribution snapshot — 01 January 2027
+#### Contribution snapshot — 02 January 2027
 
-Public pull requests authored by [@Devesh-Yadav10](https://github.com/Devesh-Yadav10), targeting repositories owned by other accounts. The rolling 12-month window starts on 2026-01-01. Merges are counted by merge date; other period metrics use PR creation date.
+Public pull requests authored by [@Devesh-Yadav10](https://github.com/Devesh-Yadav10), targeting repositories owned by other accounts. The rolling 12-month window starts on 2026-01-02. Merges are counted by merge date; other period metrics use PR creation date.
 
 | Metric | Last 12 months | All time |
 | :--- | ---: | ---: |
-| **Merged external pull requests** | **167** | **168** |
-| External pull requests opened | 251 | 255 |
-| External pull requests currently open | 75 | 76 |
+| **Merged external pull requests** | **169** | **170** |
+| External pull requests opened | 252 | 256 |
+| External pull requests currently open | 74 | 75 |
 | Closed without merging | 9 | 11 |
 | Distinct external repositories with PRs | 53 | 56 |
 | Distinct external repositories with merged PRs | 39 | 40 |
 
-**Live GitHub evidence:** [Merged PRs in the snapshot period](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Amerged+merged%3A%3E%3D2026-01-01&type=pullrequests) · [All merged external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Amerged&type=pullrequests) · [Open external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Aopen&type=pullrequests) · [All external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10&type=pullrequests) · [Contribution activity](https://github.com/Devesh-Yadav10?tab=overview)
+**Live GitHub evidence:** [Merged PRs in the snapshot period](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Amerged+merged%3A%3E%3D2026-01-02&type=pullrequests) · [All merged external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Amerged&type=pullrequests) · [Open external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Aopen&type=pullrequests) · [All external PRs](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10&type=pullrequests) · [Contribution activity](https://github.com/Devesh-Yadav10?tab=overview)
 
 Automatically refreshed by GitHub Actions every six hours. Open PRs and PRs targeting my own repositories do not count toward external merges. Counts reflect public GitHub records, not submissions or approvals.
 
-Broader GitHub activity: **276** public authored PRs (including personal repositories) and **30** public non-fork repositories. These are separate from the external contribution totals.
+Broader GitHub activity: **284** public authored PRs (including personal repositories) and **30** public non-fork repositories. These are separate from the external contribution totals.
 
 <details>
 <summary>Explore merged PRs by upstream project</summary>
@@ -82,17 +82,17 @@ Broader GitHub activity: **276** public authored PRs (including personal reposit
 | [mohmad-dev/egypt-id-js](https://github.com/mohmad-dev/egypt-id-js) | 4 | [#119](https://github.com/mohmad-dev/egypt-id-js/pull/119) feat: add isBornAfter helper · [#113](https://github.com/mohmad-dev/egypt-id-js/pull/113) test: smoke-test packed ESM, CJS and TypeScript consumers · [#103](https://github.com/mohmad-dev/egypt-id-js/pull/103) ci: report test coverage and enforce regression thresholds · [#89](https://github.com/mohmad-dev/egypt-id-js/pull/89) feat: add isBornInYear helper |
 | [chrischarli/ci-bloat-guard](https://github.com/chrischarli/ci-bloat-guard) | 3 | [#36](https://github.com/chrischarli/ci-bloat-guard/pull/36) feat: add ignore paths and selectively disabled bloat rules · [#35](https://github.com/chrischarli/ci-bloat-guard/pull/35) fix: mask inline JSX prose without swallowing trailing code · [#34](https://github.com/chrischarli/ci-bloat-guard/pull/34) feat: support custom test and fixture path patterns |
 | [Havesomecode/runtime-impact-graph](https://github.com/Havesomecode/runtime-impact-graph) | 3 | [#14](https://github.com/Havesomecode/runtime-impact-graph/pull/14) fix(package): provide CommonJS-specific declarations · [#13](https://github.com/Havesomecode/runtime-impact-graph/pull/13) fix(package): build distribution before packing · [#12](https://github.com/Havesomecode/runtime-impact-graph/pull/12) fix(dot): preserve label spacing for control characters |
+| [OMD-123/failsweep](https://github.com/OMD-123/failsweep) | 3 | [#29](https://github.com/OMD-123/failsweep/pull/29) Treat PostgreSQL FETCH as a read during fault planning · [#20](https://github.com/OMD-123/failsweep/pull/20) Accept patience and test-timeout flags during replay · [#19](https://github.com/OMD-123/failsweep/pull/19) Normalize repeated VALUES rows without a following space |
+| [eihabelradie/ranking-eval-audit](https://github.com/eihabelradie/ranking-eval-audit) | 2 | [#27](https://github.com/eihabelradie/ranking-eval-audit/pull/27) Reject unterminated quoted fields in audit CSV inputs · [#8](https://github.com/eihabelradie/ranking-eval-audit/pull/8) docs: add reproducible TREC-style graded audit example |
 | [javadzareei/review-ledger](https://github.com/javadzareei/review-ledger) | 2 | [#128](https://github.com/javadzareei/review-ledger/pull/128) feat: import SARIF findings into the review ledger · [#126](https://github.com/javadzareei/review-ledger/pull/126) fix: distinguish dotted code references from credentials |
 | [kabaruday/paper-first-desk](https://github.com/kabaruday/paper-first-desk) | 2 | [#17](https://github.com/kabaruday/paper-first-desk/pull/17) fix: reject invalid backtest transaction costs · [#16](https://github.com/kabaruday/paper-first-desk/pull/16) fix: report public data fetch failures |
 | [kunalraha-ai/GrowthSent](https://github.com/kunalraha-ai/GrowthSent) | 2 | [#42](https://github.com/kunalraha-ai/GrowthSent/pull/42) fix(mail): separate adjacent table cells in HTML-only previews · [#39](https://github.com/kunalraha-ai/GrowthSent/pull/39) fix(mail): use HTML preview when plain alternative is blank |
 | [modelpath-dev/ShieldPrompt](https://github.com/modelpath-dev/ShieldPrompt) | 2 | [#105](https://github.com/modelpath-dev/ShieldPrompt/pull/105) Explain the default recovery vault location in mask help · [#83](https://github.com/modelpath-dev/ShieldPrompt/pull/83) Keep CLI security tests runnable without Windows symlink privileges |
-| [OMD-123/failsweep](https://github.com/OMD-123/failsweep) | 2 | [#20](https://github.com/OMD-123/failsweep/pull/20) Accept patience and test-timeout flags during replay · [#19](https://github.com/OMD-123/failsweep/pull/19) Normalize repeated VALUES rows without a following space |
 | [Rugved-dev18/TerraVektor](https://github.com/Rugved-dev18/TerraVektor) | 2 | [#28](https://github.com/Rugved-dev18/TerraVektor/pull/28) fix(api): validate Sentinel-2 GeoJSON polygons before cache lookup · [#27](https://github.com/Rugved-dev18/TerraVektor/pull/27) fix(parser): include the full end month in date ranges |
 | [Sanjays2402/raft](https://github.com/Sanjays2402/raft) | 2 | [#10](https://github.com/Sanjays2402/raft/pull/10) fix: require current term commit before serving reads · [#9](https://github.com/Sanjays2402/raft/pull/9) fix: display leader marker in status line |
 | [adam-atomic-git/design-system-atomic](https://github.com/adam-atomic-git/design-system-atomic) | 1 | [#42](https://github.com/adam-atomic-git/design-system-atomic/pull/42) fix(audit): ignore quoted CSS text when detecting hardcoded values |
 | [akosbeke/plan-says-run](https://github.com/akosbeke/plan-says-run) | 1 | [#257](https://github.com/akosbeke/plan-says-run/pull/257) fix(app): require enough days for the weekly runs (#253) |
 | [AryanPatelx/free-model-aggregator](https://github.com/AryanPatelx/free-model-aggregator) | 1 | [#111](https://github.com/AryanPatelx/free-model-aggregator/pull/111) fix: reject OpenRouter IDs without model names |
-| [eihabelradie/ranking-eval-audit](https://github.com/eihabelradie/ranking-eval-audit) | 1 | [#8](https://github.com/eihabelradie/ranking-eval-audit/pull/8) docs: add reproducible TREC-style graded audit example |
 | [hemantlabs/PaisePair](https://github.com/hemantlabs/PaisePair) | 1 | [#2](https://github.com/hemantlabs/PaisePair/pull/2) Keep party search results with repeated spaces |
 | [hemantlabs/StatementCheck](https://github.com/hemantlabs/StatementCheck) | 1 | [#2](https://github.com/hemantlabs/StatementCheck/pull/2) Find transactions by either supported date format |
 | [maisamakife1-ai/obj-preflight](https://github.com/maisamakife1-ai/obj-preflight) | 1 | [#33](https://github.com/maisamakife1-ai/obj-preflight/pull/33) Test binary STL with a solid header |
@@ -105,7 +105,7 @@ Broader GitHub activity: **276** public authored PRs (including personal reposit
 | [waltermoinac-cmyk/raziel_relay_llm](https://github.com/waltermoinac-cmyk/raziel_relay_llm) | 1 | [#42](https://github.com/waltermoinac-cmyk/raziel_relay_llm/pull/42) Recognize longer approval-only reviewer replies |
 | [YoyoJesus/CardSmith](https://github.com/YoyoJesus/CardSmith) | 1 | [#50](https://github.com/YoyoJesus/CardSmith/pull/50) fix(style): show accessible hex color validation errors |
 
-Earlier merged external PRs: **1** — [view history](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Amerged+merged%3A%3C2026-01-01&type=pullrequests).
+Earlier merged external PRs: **1** — [view history](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADevesh-Yadav10+-user%3ADevesh-Yadav10+is%3Amerged+merged%3A%3C2026-01-02&type=pullrequests).
 
 </details>
 
