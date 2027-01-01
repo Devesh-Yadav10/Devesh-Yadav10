@@ -6,6 +6,8 @@ I build systems that connect reliable backend infrastructure with practical AI a
 
 [Portfolio](https://portfolio-v3-one-mauve.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/devesh-yadav-a51b82290/) · [Email](mailto:devesh.extras10@gmail.com) · [Repositories](https://github.com/Devesh-Yadav10?tab=repositories) · [Contribution history](https://github.com/Devesh-Yadav10?tab=overview)
 
+![Profile views](https://komarev.com/ghpvc/?username=Devesh-Yadav10&label=Profile%20views&color=0e75b6&style=flat)
+
 ## Selected engineering projects
 
 | Project | Engineering focus |
