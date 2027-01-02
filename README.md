@@ -4,7 +4,7 @@
 
 I build systems that connect reliable backend infrastructure with practical AI applications. My interests include distributed job processing, workflow engines, agent orchestration, retrieval-augmented generation, and software reliability.
 
-[Portfolio](https://portfolio-v3-one-mauve.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/devesh-yadav-a51b82290/) · [Email](mailto:devesh.extras10@gmail.com) · [Repositories](https://github.com/Devesh-Yadav10?tab=repositories) · [Contribution history](https://github.com/Devesh-Yadav10?tab=overview)
+[Portfolio](https://heydevesh.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/devesh-yadav-a51b82290/) · [Email](mailto:devesh.extras10@gmail.com) · [Repositories](https://github.com/Devesh-Yadav10?tab=repositories) · [Contribution history](https://github.com/Devesh-Yadav10?tab=overview)
 
 ![Profile views](https://komarev.com/ghpvc/?username=Devesh-Yadav10&label=Profile%20views&color=0e75b6&style=flat)
 
@@ -21,6 +21,10 @@ I build systems that connect reliable backend infrastructure with practical AI a
 | **[ProdPilot](https://github.com/Devesh-Yadav10/ProdPilot)** — PR risk analysis demo | Python AST analysis for N+1 query patterns, deterministic impact estimates using synthetic metrics, optional LLM summaries, and GitHub webhook integration. |
 
 ## Open source
+
+I maintain [SuiteSentry](https://github.com/Devesh-Yadav10/SuiteSentry), an offline JUnit comparison tool. I review changes, triage issues and publish releases to [PyPI](https://pypi.org/project/suitesentry/). For [v0.4.0](https://github.com/Devesh-Yadav10/SuiteSentry/releases/tag/v0.4.0), I documented [40 merged PRs from 20 external authors](https://devesh-yadav10.github.io/SuiteSentry/community.html).
+
+[Try the browser demo](https://devesh-yadav10.github.io/SuiteSentry/playground.html) · [See the optional example merged by Ranking Eval Audit](https://github.com/eihabelradie/ranking-eval-audit/pull/34)
 
 I contribute fixes, features, and regression tests to public projects in developer tooling, AI infrastructure, application security, accessibility, and frontend/backend reliability. I focus on clear reproduction steps, focused changes, and verification that maintainers can review. Where applicable, PR descriptions document AI assistance and verification limitations.
 
